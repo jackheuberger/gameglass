@@ -1,5 +1,5 @@
 {
-  "count": 2804,
+  "count": 2805,
   "market": "US",
   "games": [
     {
@@ -29656,6 +29656,43 @@
       "first_seen_at": "2026-07-10T16:11:29Z",
       "last_changed_at": "2026-07-10T22:11:03Z",
       "added_at": null,
+      "removed_at": null
+    },
+    {
+      "id": "FARCRY3",
+      "title": "Far Cry 3",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "BPX57N768756"
+      ],
+      "xcloud_title_id": "FARCRY3",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Ubisoft",
+      "developer": "Ubisoft",
+      "base_product_id": "BPX57N768756",
+      "xbox_title_id": 2140237767,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.59102.68254869221317023.c7c76149-5b5d-424f-b097-068ea000918b.c37834d4-c860-46a1-b312-616b95c09c40",
+      "is_free": false,
+      "price_value": 19.99,
+      "price_formatted": "$19.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-11-30T08:29:21Z",
+      "last_changed_at": "2026-11-30T08:29:21Z",
+      "added_at": "2026-11-30T08:29:21Z",
       "removed_at": null
     },
     {
@@ -103570,5 +103607,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-11-29T20:38:43Z"
+  "generated_at": "2026-11-30T08:29:21Z"
 }
