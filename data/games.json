@@ -1,5 +1,5 @@
 {
-  "count": 2805,
+  "count": 2806,
   "market": "US",
   "games": [
     {
@@ -4673,7 +4673,7 @@
     {
       "id": "ARCHVALE",
       "title": "Archvale",
-      "streamable": false,
+      "streamable": true,
       "market": "US",
       "product_ids": [
         "9P3MGM8ZCS5D"
@@ -4703,9 +4703,9 @@
       "price_formatted": "$14.99",
       "price_currency": "USD",
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-12-01T02:12:12Z",
-      "added_at": null,
-      "removed_at": "2026-12-01T02:12:12Z"
+      "last_changed_at": "2026-12-02T02:38:43Z",
+      "added_at": "2026-12-02T02:38:43Z",
+      "removed_at": null
     },
     {
       "id": "ARCRAIDERS",
@@ -17665,9 +17665,9 @@
       ],
       "tiers": {
         "essential": "purchase",
-        "premium": "purchase",
+        "premium": "included",
         "starter": "purchase",
-        "ultimate": "purchase"
+        "ultimate": "included"
       },
       "publisher": "Aggro Crab",
       "developer": "Aggro Crab",
@@ -17679,7 +17679,7 @@
       "price_formatted": "$7.99",
       "price_currency": "USD",
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-07-10T22:11:03Z",
+      "last_changed_at": "2026-12-02T02:38:43Z",
       "added_at": null,
       "removed_at": null
     },
@@ -23241,9 +23241,9 @@
       ],
       "tiers": {
         "essential": "purchase",
-        "premium": "purchase",
+        "premium": "included",
         "starter": "purchase",
-        "ultimate": "purchase"
+        "ultimate": "included"
       },
       "publisher": "Serenity Forge",
       "developer": "Team Salvato",
@@ -23255,7 +23255,7 @@
       "price_formatted": "$14.99",
       "price_currency": "USD",
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-07-10T22:11:03Z",
+      "last_changed_at": "2026-12-02T02:38:43Z",
       "added_at": null,
       "removed_at": null
     },
@@ -25753,7 +25753,7 @@
       "developer": "Funcom",
       "base_product_id": "9PJ6FV3130QZ",
       "xbox_title_id": 1780788060,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.15231.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.2d59a2c9-5ea7-4e0d-97d3-8ffc82818b7c",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.37212.14221973547534254.b1c68e4d-b4a8-426c-905c-9bdbb5f6b934.ac3b312d-722e-41a4-bf23-3b3fd2c05262",
       "is_free": false,
       "price_value": 49.99,
       "price_formatted": "$49.99",
@@ -27092,9 +27092,9 @@
       ],
       "tiers": {
         "essential": "purchase",
-        "premium": "purchase",
+        "premium": "included",
         "starter": "purchase",
-        "ultimate": "purchase"
+        "ultimate": "included"
       },
       "publisher": "Cococucumber",
       "developer": "Cococucumber",
@@ -27106,7 +27106,7 @@
       "price_formatted": "$24.99",
       "price_currency": "USD",
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-07-10T22:11:03Z",
+      "last_changed_at": "2026-12-02T02:38:43Z",
       "added_at": null,
       "removed_at": null
     },
@@ -29537,7 +29537,7 @@
       "developer": "Bethesda Game Studios",
       "base_product_id": "BS6WJ2L56B10",
       "xbox_title_id": 332913499,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.27308.70143269474194625.b0e8b744-cb24-48cd-9498-108cc064643f.3b3afca7-622d-44bd-b112-ff6d4e025fce",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.43355.70143269474194625.12854ae2-50de-4f3b-b004-b2d7fe840724.aa551e4a-2174-4a46-8b05-ae6f67ce8ad5",
       "is_free": false,
       "price_value": 39.99,
       "price_formatted": "$39.99",
@@ -39017,6 +39017,43 @@
       "removed_at": null
     },
     {
+      "id": "HELAOFMICEMAGIC",
+      "title": "Hela: of Mice & Magic",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9NMBDPRKK1XF"
+      ],
+      "xcloud_title_id": "HELAOFMICEMAGIC",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Knights Peak",
+      "developer": "Windup",
+      "base_product_id": "9NMBDPRKK1XF",
+      "xbox_title_id": 1613107993,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.6309.13695455777746470.b5065f12-4f24-419f-8748-b2862b4eb30c.91de7f3a-0fc1-4a76-9c67-04f11599e14e",
+      "is_free": false,
+      "price_value": 29.99,
+      "price_formatted": "$29.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-02T02:38:43Z",
+      "last_changed_at": "2026-12-02T02:38:43Z",
+      "added_at": "2026-12-02T02:38:43Z",
+      "removed_at": null
+    },
+    {
       "id": "HELIXJUMP",
       "title": "Helix Jump",
       "streamable": true,
@@ -43396,9 +43433,9 @@
       ],
       "tiers": {
         "essential": "purchase",
-        "premium": "purchase",
+        "premium": "included",
         "starter": "purchase",
-        "ultimate": "purchase"
+        "ultimate": "included"
       },
       "publisher": "Beep Japan Inc.",
       "developer": "Nagai Industries",
@@ -43410,7 +43447,7 @@
       "price_formatted": "$24.99",
       "price_currency": "USD",
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-07-10T22:11:03Z",
+      "last_changed_at": "2026-12-02T02:38:43Z",
       "added_at": null,
       "removed_at": null
     },
@@ -51008,9 +51045,9 @@
       ],
       "tiers": {
         "essential": "purchase",
-        "premium": "purchase",
+        "premium": "included",
         "starter": "purchase",
-        "ultimate": "purchase"
+        "ultimate": "included"
       },
       "publisher": "Kwalee ",
       "developer": "Kwalee Labs",
@@ -51022,7 +51059,7 @@
       "price_formatted": "$29.99",
       "price_currency": "USD",
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-07-10T22:11:03Z",
+      "last_changed_at": "2026-12-02T02:38:43Z",
       "added_at": null,
       "removed_at": null
     },
@@ -51972,7 +52009,7 @@
       "developer": "NetEase Games",
       "base_product_id": "9N8PMW7QMD3D",
       "xbox_title_id": 1794906646,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.22935.14045436403630681.060cf79a-b366-4c69-a6e3-2e23c6021b64.f9f6d671-17bf-4525-8166-3d2a8c6081ba",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.24127.14045436403630681.1d058d2b-7554-4bec-b27c-dcaf6e775ea1.acb946e0-d2cf-4f2d-ba99-c0711f399b6a",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -54387,7 +54424,7 @@
     {
       "id": "MINIWORDS",
       "title": "Mini Words",
-      "streamable": false,
+      "streamable": true,
       "market": "US",
       "product_ids": [
         "9NVM06XR8VJV"
@@ -54417,9 +54454,9 @@
       "price_formatted": "$2.99",
       "price_currency": "USD",
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-12-01T02:12:12Z",
-      "added_at": null,
-      "removed_at": "2026-12-01T02:12:12Z"
+      "last_changed_at": "2026-12-02T02:38:43Z",
+      "added_at": "2026-12-02T02:38:43Z",
+      "removed_at": null
     },
     {
       "id": "MIOMEMORIESINORBIT",
@@ -77494,7 +77531,7 @@
       "developer": "Titan Forge Games",
       "base_product_id": "9NV8W1KJSQLL",
       "xbox_title_id": 1993741445,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.61571.14402893629943553.6e6c7d04-2186-4859-a2b8-45f1f1799a2e.bbc0f7a0-8939-4be2-95f9-d3a038af4eed",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.37467.14402893629943553.e9132a0c-f925-4165-99e5-45bb886763c2.239e412c-3b21-4196-8ea7-205b1610a419",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -83070,7 +83107,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Unknown Worlds Entertainment, Inc.",
+      "publisher": "Unknown Worlds Entertainment, Inc. & KRAFTON, Inc.",
       "developer": "Unknown Worlds Entertainment, Inc.",
       "base_product_id": "9PJPCB188SVG",
       "xbox_title_id": 2119021593,
@@ -90719,9 +90756,9 @@
       ],
       "tiers": {
         "essential": "purchase",
-        "premium": "purchase",
+        "premium": "included",
         "starter": "purchase",
-        "ultimate": "purchase"
+        "ultimate": "included"
       },
       "publisher": "Xbox Game Studios",
       "developer": "Obsidian Entertainment",
@@ -90733,7 +90770,7 @@
       "price_formatted": "$69.99",
       "price_currency": "USD",
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-07-10T22:11:03Z",
+      "last_changed_at": "2026-12-02T02:38:43Z",
       "added_at": null,
       "removed_at": null
     },
@@ -91052,9 +91089,9 @@
       ],
       "tiers": {
         "essential": "purchase",
-        "premium": "purchase",
+        "premium": "included",
         "starter": "purchase",
-        "ultimate": "purchase"
+        "ultimate": "included"
       },
       "publisher": "Kwalee",
       "developer": "Fallen Tree Games",
@@ -91066,7 +91103,7 @@
       "price_formatted": "$29.99",
       "price_currency": "USD",
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-07-10T22:11:03Z",
+      "last_changed_at": "2026-12-02T02:38:43Z",
       "added_at": null,
       "removed_at": null
     },
@@ -100688,7 +100725,7 @@
     {
       "id": "WHILETHEIRONSHOT",
       "title": "While the Iron's Hot",
-      "streamable": false,
+      "streamable": true,
       "market": "US",
       "product_ids": [
         "9P2F4C1XFZJ4"
@@ -100718,9 +100755,9 @@
       "price_formatted": "$19.99",
       "price_currency": "USD",
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-12-01T02:12:12Z",
-      "added_at": null,
-      "removed_at": "2026-12-01T02:12:12Z"
+      "last_changed_at": "2026-12-02T02:38:43Z",
+      "added_at": "2026-12-02T02:38:43Z",
+      "removed_at": null
     },
     {
       "id": "WHILETRUELEARN",
@@ -102116,7 +102153,7 @@
       "developer": "Wargaming.net",
       "base_product_id": "C57L9GR0HHB7",
       "xbox_title_id": 840116976,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.53039.67082279703731056.6e3bd00c-6996-4fb3-aaff-b5a1ec4229ca.061bb57d-d87a-4a28-84f4-843bf0f65d4c",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.28199.67082279703731056.9daee218-5840-413c-979e-fb3814f9d4a8.a1f25dc4-83a1-4d82-87c3-67b7e1151538",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -103189,7 +103226,7 @@
       "developer": "Shanghai JiaoZhai Technology Co.,Ltd.",
       "base_product_id": "9N4X0WFZ2STM",
       "xbox_title_id": 1696147865,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.58815.13974579424110118.f25d72f8-8c3b-4aa5-9d1f-ec335023c9b3.a33bb192-d9d2-48fd-b7ab-9892f5ce53a9",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.55497.13974579424110118.9658d679-e688-455a-8db9-b3d7b8df8238.4a0d7a4a-9330-49c1-af2b-943caa3ee033",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -103607,5 +103644,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-01T02:12:12Z"
+  "generated_at": "2026-12-02T02:38:43Z"
 }
