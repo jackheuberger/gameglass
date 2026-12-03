@@ -1,5 +1,5 @@
 {
-  "count": 2806,
+  "count": 2808,
   "market": "US",
   "games": [
     {
@@ -8994,7 +8994,7 @@
     },
     {
       "id": "BENDYANDTHEINKMACHINE",
-      "title": "Bendy and the Ink Machine",
+      "title": "Bendy and the Ink Machine (Xbox One)",
       "streamable": true,
       "market": "US",
       "product_ids": [
@@ -9031,7 +9031,7 @@
     },
     {
       "id": "BENDYANDTHEINKMACHINEXBOXSERIESXS",
-      "title": "Bendy and the Ink Machine (Xbox Series X|S)",
+      "title": "Bendy and the Ink Machine",
       "streamable": true,
       "market": "US",
       "product_ids": [
@@ -51687,6 +51687,43 @@
       "removed_at": null
     },
     {
+      "id": "MANICMINER",
+      "title": "MANIC MINER",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9N57QQZ1FKQP"
+      ],
+      "xcloud_title_id": "MANICMINER",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "BBG Entertainment GmbH",
+      "developer": "BBG Entertainment GmbH",
+      "base_product_id": "9N57QQZ1FKQP",
+      "xbox_title_id": 2142031018,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.44819.13968438263260690.11253634-b54e-4b3d-9255-b5c24f233d75.60d94bc9-aa08-4262-8778-668988dbd892",
+      "is_free": false,
+      "price_value": 12.99,
+      "price_formatted": "$12.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-03T07:28:40Z",
+      "last_changed_at": "2026-12-03T07:28:40Z",
+      "added_at": "2026-12-03T07:28:40Z",
+      "removed_at": null
+    },
+    {
       "id": "MANNYS",
       "title": "Manny's",
       "streamable": true,
@@ -92920,6 +92957,43 @@
       "removed_at": null
     },
     {
+      "id": "THIEFTHEDARKPROJECTREMASTERED",
+      "title": "Thief: The Dark Project Remastered",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9P858BX7N341"
+      ],
+      "xcloud_title_id": "THIEFTHEDARKPROJECTREMASTERED",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Atari",
+      "developer": "Nightdive Studios",
+      "base_product_id": "9P858BX7N341",
+      "xbox_title_id": 1685959047,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.2265.14098910975075762.e31873c4-7726-4a38-a17f-0803893f99f9.7ccdfbd7-2a98-4aaf-9ee1-75ebfe2e1ae6",
+      "is_free": false,
+      "price_value": 29.99,
+      "price_formatted": "$29.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-03T07:28:40Z",
+      "last_changed_at": "2026-12-03T07:28:40Z",
+      "added_at": "2026-12-03T07:28:40Z",
+      "removed_at": null
+    },
+    {
       "id": "THIMBLEWEEDPARK",
       "title": "Thimbleweed Park",
       "streamable": true,
@@ -102116,7 +102190,7 @@
       "developer": "Wargaming.net",
       "base_product_id": "9N11JM7F5CXK",
       "xbox_title_id": 1649064189,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.16023.13914660851585642.9f8fad79-398d-4e02-8c2d-0e82d5db2e14.bbde161d-e55b-4b24-af08-ed43669ee72d",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.13709.13914660851585642.c86b5e1a-1876-4f90-9d8d-670a48ce5840.2b89b207-3483-4b48-be81-452734ad70a7",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -103644,5 +103718,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-02T02:38:43Z"
+  "generated_at": "2026-12-03T07:28:40Z"
 }
