@@ -1,5 +1,5 @@
 {
-  "count": 2813,
+  "count": 2815,
   "market": "US",
   "games": [
     {
@@ -1967,6 +1967,43 @@
       "first_seen_at": "2026-07-10T16:11:29Z",
       "last_changed_at": "2026-07-10T22:11:03Z",
       "added_at": null,
+      "removed_at": null
+    },
+    {
+      "id": "AGAMEABOUTDIGGINGAHOLETOGETHER",
+      "title": "A Game About Digging A Hole™ Together",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9NB9DVK9HXVF"
+      ],
+      "xcloud_title_id": "AGAMEABOUTDIGGINGAHOLETOGETHER",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "rokaplay",
+      "developer": "Mi'pu'mi Games",
+      "base_product_id": "9NB9DVK9HXVF",
+      "xbox_title_id": 2133156751,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.10281.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.a11b9c19-f7b7-4100-b90f-5f9f8fecda2d",
+      "is_free": false,
+      "price_value": 5.99,
+      "price_formatted": "$5.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-04T20:56:45Z",
+      "last_changed_at": "2026-12-04T20:56:45Z",
+      "added_at": "2026-12-04T20:56:45Z",
       "removed_at": null
     },
     {
@@ -31575,7 +31612,7 @@
       "developer": "Fishing Planet LLC",
       "base_product_id": "BVM002M8HH0S",
       "xbox_title_id": 490838306,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.6398.70971773779833883.ef92a1db-1101-41b0-b867-29c518a9a074.2713b79c-03c8-40ff-b803-a1569a6733af",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.52218.70971773779833883.c02445bf-07ed-4be3-8d18-8687bd4f6cf7.5a515f1e-cfdc-4da7-9f7d-2a6178492336",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -32988,11 +33025,12 @@
     },
     {
       "id": "FREESTYLEFOOTBALL2",
-      "title": "FreeStyle Football 2",
+      "title": "FreeStyle Football 2 - Standard Edition",
       "streamable": true,
       "market": "US",
       "product_ids": [
-        "9NL8MF491NRZ"
+        "9NL8MF491NRZ",
+        "9N40V65R2R3R"
       ],
       "xcloud_title_id": "FREESTYLEFOOTBALL2",
       "programs": [
@@ -33011,15 +33049,15 @@
       },
       "publisher": "JOYCITY Corp.",
       "developer": "WOORE",
-      "base_product_id": "9NL8MF491NRZ",
-      "xbox_title_id": 2033987728,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.4783.13716374112172288.606f83a3-2215-4208-9cfd-633b290839ea.7718b2b5-8067-456d-bd72-26d35dc07cef",
+      "base_product_id": "9N40V65R2R3R",
+      "xbox_title_id": null,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.4783.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.a4987b51-7d2c-42c3-85ce-70ab4d5b4666",
       "is_free": false,
-      "price_value": null,
-      "price_formatted": null,
-      "price_currency": null,
+      "price_value": 29.99,
+      "price_formatted": "$29.99",
+      "price_currency": "USD",
       "first_seen_at": "2026-12-04T08:01:18Z",
-      "last_changed_at": "2026-12-04T08:01:18Z",
+      "last_changed_at": "2026-12-04T20:56:45Z",
       "added_at": "2026-12-04T08:01:18Z",
       "removed_at": null
     },
@@ -88370,6 +88408,43 @@
       "removed_at": "2026-11-25T08:41:12Z"
     },
     {
+      "id": "THEFALCONEERREVOLUTIONREMASTER",
+      "title": "The Falconeer: Revolution Remaster",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9PNZP52C1896"
+      ],
+      "xcloud_title_id": "THEFALCONEERREVOLUTIONREMASTER",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Wired Productions",
+      "developer": "Tomas Sala",
+      "base_product_id": "9PNZP52C1896",
+      "xbox_title_id": 1701421547,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.56702.14334632148628411.13123618-2be1-46e3-a225-b6db457d8a66.bf650f6a-6e6e-467e-902f-bb64a55cfa69",
+      "is_free": false,
+      "price_value": 19.99,
+      "price_formatted": "$19.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-04T20:56:45Z",
+      "last_changed_at": "2026-12-04T20:56:45Z",
+      "added_at": "2026-12-04T20:56:45Z",
+      "removed_at": null
+    },
+    {
       "id": "THEFINALS",
       "title": "THE FINALS",
       "streamable": true,
@@ -103903,5 +103978,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-04T08:01:18Z"
+  "generated_at": "2026-12-04T20:56:45Z"
 }
