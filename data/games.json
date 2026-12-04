@@ -1,5 +1,5 @@
 {
-  "count": 2808,
+  "count": 2813,
   "market": "US",
   "games": [
     {
@@ -4726,9 +4726,9 @@
       ],
       "tiers": {
         "essential": "purchase",
-        "premium": "purchase",
+        "premium": "included",
         "starter": "purchase",
-        "ultimate": "purchase"
+        "ultimate": "included"
       },
       "publisher": "Embark Studios",
       "developer": "Embark Studios",
@@ -4740,7 +4740,7 @@
       "price_formatted": "$39.99",
       "price_currency": "USD",
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-07-10T22:11:03Z",
+      "last_changed_at": "2026-12-04T08:01:18Z",
       "added_at": null,
       "removed_at": null
     },
@@ -27222,6 +27222,43 @@
       "removed_at": null
     },
     {
+      "id": "EDGEOFMEMORIES",
+      "title": "Edge of Memories",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9P43B4SRJK0S"
+      ],
+      "xcloud_title_id": "EDGEOFMEMORIES",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Nacon",
+      "developer": "Midgar Studio",
+      "base_product_id": "9P43B4SRJK0S",
+      "xbox_title_id": 2141417545,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.47261.14601231479917995.a488ad97-ea47-4589-86a8-e408dcf6711f.042803dd-8b48-461e-9305-c9ca6f014d54",
+      "is_free": false,
+      "price_value": 39.99,
+      "price_formatted": "$39.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-04T08:01:18Z",
+      "last_changed_at": "2026-12-04T08:01:18Z",
+      "added_at": "2026-12-04T08:01:18Z",
+      "removed_at": null
+    },
+    {
       "id": "EDITHFINCH",
       "title": "What Remains of Edith Finch",
       "streamable": true,
@@ -29582,6 +29619,43 @@
       "first_seen_at": "2026-07-10T16:11:29Z",
       "last_changed_at": "2026-07-10T22:11:03Z",
       "added_at": null,
+      "removed_at": null
+    },
+    {
+      "id": "FALLUP",
+      "title": "Fall Up",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9P71VBRKDB72"
+      ],
+      "xcloud_title_id": "FALLUP",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Astrolabe Games",
+      "developer": "Unicellular Games",
+      "base_product_id": "9P71VBRKDB72",
+      "xbox_title_id": 1822231925,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.49584.14613132255035179.4214d15b-2709-4782-b4d9-c7f04d921346.e7b92b0d-1ced-4414-91b1-ea41839787c3",
+      "is_free": false,
+      "price_value": 19.99,
+      "price_formatted": "$19.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-04T08:01:18Z",
+      "last_changed_at": "2026-12-04T08:01:18Z",
+      "added_at": "2026-12-04T08:01:18Z",
       "removed_at": null
     },
     {
@@ -32910,6 +32984,43 @@
       "first_seen_at": "2026-08-15T13:04:09Z",
       "last_changed_at": "2026-08-15T13:04:09Z",
       "added_at": "2026-08-15T13:04:09Z",
+      "removed_at": null
+    },
+    {
+      "id": "FREESTYLEFOOTBALL2",
+      "title": "FreeStyle Football 2",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9NL8MF491NRZ"
+      ],
+      "xcloud_title_id": "FREESTYLEFOOTBALL2",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "JOYCITY Corp.",
+      "developer": "WOORE",
+      "base_product_id": "9NL8MF491NRZ",
+      "xbox_title_id": 2033987728,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.4783.13716374112172288.606f83a3-2215-4208-9cfd-633b290839ea.7718b2b5-8067-456d-bd72-26d35dc07cef",
+      "is_free": false,
+      "price_value": null,
+      "price_formatted": null,
+      "price_currency": null,
+      "first_seen_at": "2026-12-04T08:01:18Z",
+      "last_changed_at": "2026-12-04T08:01:18Z",
+      "added_at": "2026-12-04T08:01:18Z",
       "removed_at": null
     },
     {
@@ -55490,6 +55601,43 @@
       "first_seen_at": "2026-07-10T16:11:29Z",
       "last_changed_at": "2026-07-10T22:11:03Z",
       "added_at": null,
+      "removed_at": null
+    },
+    {
+      "id": "MONSTERHUNTERWILDS",
+      "title": "Monster Hunter Wilds",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9NMT6XFN0LVD"
+      ],
+      "xcloud_title_id": "MONSTERHUNTERWILDS",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "CAPCOM CO., LTD.",
+      "developer": "CAPCOM CO., LTD.",
+      "base_product_id": "9NMT6XFN0LVD",
+      "xbox_title_id": 2143033449,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.18702.13756178220832359.b47fa0aa-4556-4117-82a2-a06b869c8fed.3e94da33-7e0d-4c1e-8d2b-be8ca659156b",
+      "is_free": false,
+      "price_value": 39.99,
+      "price_formatted": "$39.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-04T08:01:18Z",
+      "last_changed_at": "2026-12-04T08:01:18Z",
+      "added_at": "2026-12-04T08:01:18Z",
       "removed_at": null
     },
     {
@@ -84302,6 +84450,43 @@
       "removed_at": null
     },
     {
+      "id": "SURVIVALMACHINE",
+      "title": "Survival Machine",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9PNTQNFWG75Z"
+      ],
+      "xcloud_title_id": "SURVIVALMACHINE",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "PlayWay S.A.",
+      "developer": "Grape Pickers / Console Labs S.A.",
+      "base_product_id": "9PNTQNFWG75Z",
+      "xbox_title_id": 2133829340,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.56372.14341930868846472.5dad23fe-a290-4a10-87c9-0955529ae992.0d5a791b-25b7-43a5-b688-c486c9dee086",
+      "is_free": false,
+      "price_value": 19.99,
+      "price_formatted": "$19.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-04T08:01:18Z",
+      "last_changed_at": "2026-12-04T08:01:18Z",
+      "added_at": "2026-12-04T08:01:18Z",
+      "removed_at": null
+    },
+    {
       "id": "SURVIVEONRAFT",
       "title": "Survive on Raft",
       "streamable": true,
@@ -103718,5 +103903,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-03T07:28:40Z"
+  "generated_at": "2026-12-04T08:01:18Z"
 }
