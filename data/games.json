@@ -1,5 +1,5 @@
 {
-  "count": 2815,
+  "count": 2816,
   "market": "US",
   "games": [
     {
@@ -81796,6 +81796,43 @@
       "removed_at": null
     },
     {
+      "id": "STARWARSGALACTICRACER",
+      "title": "STAR WARS: Galactic Racer™",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9MXDPXSRVML5"
+      ],
+      "xcloud_title_id": "STARWARSGALACTICRACER",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Secret Mode",
+      "developer": "Fuse Games",
+      "base_product_id": "9MXDPXSRVML5",
+      "xbox_title_id": 2103902874,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.62616.13895904591802218.0ea5fe04-8bbf-42fa-a074-e0f8955f7158.23c2097b-72bd-4b69-93c1-ee8b4799c008",
+      "is_free": false,
+      "price_value": 59.99,
+      "price_formatted": "$59.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-07T08:20:26Z",
+      "last_changed_at": "2026-12-07T08:20:26Z",
+      "added_at": "2026-12-07T08:20:26Z",
+      "removed_at": null
+    },
+    {
       "id": "STARWARSJEDIFALLENORDER",
       "title": "STAR WARS Jedi: Fallen Order™",
       "streamable": true,
@@ -102524,7 +102561,7 @@
       "developer": "Wargaming Group Limited",
       "base_product_id": "C1ZT6N30L1WH",
       "xbox_title_id": 478449077,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.27935.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.fdf697a9-4652-4ecc-8c55-1c481abbaa02",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.64469.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.9bb96dbb-246c-4f8e-aefa-abc06734ba09",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -103978,5 +104015,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-06T20:38:14Z"
+  "generated_at": "2026-12-07T08:20:26Z"
 }
