@@ -1,5 +1,5 @@
 {
-  "count": 2817,
+  "count": 2825,
   "market": "US",
   "games": [
     {
@@ -3772,7 +3772,7 @@
       "developer": "Pawprint Studio",
       "base_product_id": "9PK8PHLCQDF6",
       "xbox_title_id": 1799950478,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.48862.14271146495264987.389490b9-697a-4878-87fc-ab69dd3499a6.d383e873-d7b2-48d4-bfe2-427387d56740",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.55152.14271146495264987.a6aae5b4-332e-4c45-a94d-ee68e5bf2f03.04497166-515d-4af2-9b26-3d36c81e021e",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -12279,6 +12279,43 @@
       "first_seen_at": "2026-07-10T16:11:29Z",
       "last_changed_at": "2026-07-10T22:11:03Z",
       "added_at": null,
+      "removed_at": null
+    },
+    {
+      "id": "BULLYSCHOLARSHIPEDITION",
+      "title": "Bully: Scholarship Edition",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "C3WX803ZX8SD"
+      ],
+      "xcloud_title_id": "BULLYSCHOLARSHIPEDITION",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Rockstar Games",
+      "developer": "Rockstar New England",
+      "base_product_id": "C3WX803ZX8SD",
+      "xbox_title_id": 391208155,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.36080.66873235889732843.685adf61-8959-427d-8c3e-e4a5ef4bf7f5.0a955551-c584-4ceb-b01f-aa3aaab6dc1f",
+      "is_free": false,
+      "price_value": 14.99,
+      "price_formatted": "$14.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-08T18:34:40Z",
+      "last_changed_at": "2026-12-08T18:34:40Z",
+      "added_at": "2026-12-08T18:34:40Z",
       "removed_at": null
     },
     {
@@ -36467,6 +36504,154 @@
       "removed_at": null
     },
     {
+      "id": "GRANDTHEFTAUTOIIITHEDEFINITIVEEDITION",
+      "title": "Grand Theft Auto III – The Definitive Edition",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9NF3HCF7MWB4"
+      ],
+      "xcloud_title_id": "GRANDTHEFTAUTOIIITHEDEFINITIVEEDITION",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Rockstar Games",
+      "developer": "Rockstar Games",
+      "base_product_id": "9NF3HCF7MWB4",
+      "xbox_title_id": 1955542194,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.25765.13606777078714483.0d2b90c8-a0aa-434f-8fa3-fcb6fc7bb69b.716c1871-86a5-4232-89f1-c3fa30d6b661",
+      "is_free": false,
+      "price_value": null,
+      "price_formatted": null,
+      "price_currency": null,
+      "first_seen_at": "2026-12-08T18:34:40Z",
+      "last_changed_at": "2026-12-08T18:34:40Z",
+      "added_at": "2026-12-08T18:34:40Z",
+      "removed_at": null
+    },
+    {
+      "id": "GRANDTHEFTAUTOONLINEXBOXSERIESXS",
+      "title": "Grand Theft Auto Online (Xbox Series X|S)",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9P079R5LGV4T"
+      ],
+      "xcloud_title_id": "GRANDTHEFTAUTOONLINEXBOXSERIESXS",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "included",
+        "starter": "purchase",
+        "ultimate": "included"
+      },
+      "publisher": "Rockstar Games",
+      "developer": "Rockstar Games",
+      "base_product_id": "9P079R5LGV4T",
+      "xbox_title_id": 1778348973,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.16469.14461740201982510.10849893-1b50-4a26-b3f1-c1402fe39b3e.3099aa84-2b32-43d4-811d-9aa8d4560d16",
+      "is_free": false,
+      "price_value": null,
+      "price_formatted": null,
+      "price_currency": null,
+      "first_seen_at": "2026-12-08T18:34:40Z",
+      "last_changed_at": "2026-12-08T18:34:40Z",
+      "added_at": "2026-12-08T18:34:40Z",
+      "removed_at": null
+    },
+    {
+      "id": "GRANDTHEFTAUTOSANANDREASTHEDEFINITIVEEDITIONXBOXSERIESXS",
+      "title": "Grand Theft Auto: San Andreas – The Definitive Edition",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9P7RSGG6Z699"
+      ],
+      "xcloud_title_id": "GRANDTHEFTAUTOSANANDREASTHEDEFINITIVEEDITIONXBOXSERIESXS",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Rockstar Games",
+      "developer": "Rockstar Games",
+      "base_product_id": "9P7RSGG6Z699",
+      "xbox_title_id": 1814675537,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.33246.14101827378348672.93662c10-4dad-4358-a9d3-326c5c556ceb.f60e2bf9-750c-422b-bbcd-e9b23461eab0",
+      "is_free": false,
+      "price_value": null,
+      "price_formatted": null,
+      "price_currency": null,
+      "first_seen_at": "2026-12-08T18:34:40Z",
+      "last_changed_at": "2026-12-08T18:34:40Z",
+      "added_at": "2026-12-08T18:34:40Z",
+      "removed_at": null
+    },
+    {
+      "id": "GRANDTHEFTAUTOVICECITYTHEDEFINITIVEEDITION",
+      "title": "Grand Theft Auto: Vice City – The Definitive Edition",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9PC16M34CB91"
+      ],
+      "xcloud_title_id": "GRANDTHEFTAUTOVICECITYTHEDEFINITIVEEDITION",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Rockstar Games",
+      "developer": "Rockstar Games",
+      "base_product_id": "9PC16M34CB91",
+      "xbox_title_id": 1611051325,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.47330.14112962563674008.89c88b2b-a92d-4252-bde8-e616940d25cd.59d58a3f-fbb3-4c8d-a3e6-09a0e00fb507",
+      "is_free": false,
+      "price_value": null,
+      "price_formatted": null,
+      "price_currency": null,
+      "first_seen_at": "2026-12-08T18:34:40Z",
+      "last_changed_at": "2026-12-08T18:34:40Z",
+      "added_at": "2026-12-08T18:34:40Z",
+      "removed_at": null
+    },
+    {
       "id": "GRAPPIN",
       "title": "GRAPPIN",
       "streamable": true,
@@ -39303,7 +39488,7 @@
       "developer": "Arrowhead Games Studios, Nixxes Software",
       "base_product_id": "9P3PT7PQJD0M",
       "xbox_title_id": 1924639289,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.43359.14538027815579556.f358fa02-3caa-4f29-8eca-2536de6dba94.a6d04e55-c120-4e92-bcf3-f8ca6015d1c9",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.23648.14538027815579556.39b74809-b388-48bd-92c3-7e627b0a21f5.0e6f4ca6-0dcb-4677-b0e2-6ace17603cfe",
       "is_free": false,
       "price_value": 39.99,
       "price_formatted": "$39.99",
@@ -47519,6 +47704,43 @@
       "first_seen_at": "2026-07-10T16:11:29Z",
       "last_changed_at": "2026-07-10T22:11:03Z",
       "added_at": null,
+      "removed_at": null
+    },
+    {
+      "id": "LANOIRE",
+      "title": "L.A. Noire",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "BQDVBCS5Z4N1"
+      ],
+      "xcloud_title_id": "LANOIRE",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Rockstar Games",
+      "developer": "Rockstar Games",
+      "base_product_id": "BQDVBCS5Z4N1",
+      "xbox_title_id": 504518218,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.18440.69095560519858550.5d2b20be-2871-44c4-93ce-87fe09dc751d.74bbfb3b-4ddd-49fa-89a3-dd5adee02199",
+      "is_free": false,
+      "price_value": 39.99,
+      "price_formatted": "$39.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-08T18:34:40Z",
+      "last_changed_at": "2026-12-08T18:34:40Z",
+      "added_at": "2026-12-08T18:34:40Z",
       "removed_at": null
     },
     {
@@ -62712,11 +62934,11 @@
       "xbox_title_id": 1958257709,
       "image_url": "https://store-images.s-microsoft.com/image/apps.50712.14610793183422407.67143de2-05b8-409d-b675-e8719f2f37c6.8f7f95fc-a946-401a-ac99-752c934f52d1",
       "is_free": false,
-      "price_value": 49.99,
-      "price_formatted": "$49.99",
+      "price_value": 29.99,
+      "price_formatted": "$29.99",
       "price_currency": "USD",
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-07-10T22:11:03Z",
+      "last_changed_at": "2026-12-08T18:34:40Z",
       "added_at": null,
       "removed_at": null
     },
@@ -70109,6 +70331,80 @@
       "removed_at": null
     },
     {
+      "id": "REDDEADREDEMPTION",
+      "title": "Red Dead Redemption",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "BWKLFHWT7DHC"
+      ],
+      "xcloud_title_id": "REDDEADREDEMPTION",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Rockstar Games",
+      "developer": "Rockstar San Diego",
+      "base_product_id": "BWKLFHWT7DHC",
+      "xbox_title_id": 1145753246,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.47334.71534445913389778.3217f3df-0d90-489b-8f2f-90d018aded6a.29caf271-e3ae-49a7-aa49-cb3c27c04aad",
+      "is_free": false,
+      "price_value": null,
+      "price_formatted": null,
+      "price_currency": null,
+      "first_seen_at": "2026-12-08T18:34:40Z",
+      "last_changed_at": "2026-12-08T18:34:40Z",
+      "added_at": "2026-12-08T18:34:40Z",
+      "removed_at": null
+    },
+    {
+      "id": "REDDEADREDEMPTIONXBOXSERIESXS",
+      "title": "Red Dead Redemption",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9PD7507CN5ZZ"
+      ],
+      "xcloud_title_id": "REDDEADREDEMPTIONXBOXSERIESXS",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Rockstar Games",
+      "developer": "Rockstar Games",
+      "base_product_id": "9PD7507CN5ZZ",
+      "xbox_title_id": 2031804130,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.12222.14159780775348640.0dff97d0-5988-436b-8a3b-290c87ec1b2c.d2d0c12f-9bca-47ba-8d85-84beeab1fc17",
+      "is_free": false,
+      "price_value": null,
+      "price_formatted": null,
+      "price_currency": null,
+      "first_seen_at": "2026-12-08T18:34:40Z",
+      "last_changed_at": "2026-12-08T18:34:40Z",
+      "added_at": "2026-12-08T18:34:40Z",
+      "removed_at": null
+    },
+    {
       "id": "REDFACTIONGUERRILLAREMARSTERED",
       "title": "Red Faction Guerrilla Re-Mars-tered",
       "streamable": true,
@@ -73096,7 +73392,7 @@
       "developer": "Jagex: The RuneScape Company",
       "base_product_id": "9P402RWR63H4",
       "xbox_title_id": 2116052231,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.5982.14598963835318421.d3340a04-fc78-4b06-9abb-2849494504b3.77f5bc2d-f8c7-4630-9567-dfd26fb43cb5",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.34435.14598963835318421.9b24590d-59d7-47ce-bc1e-703c9acadce6.ce074cab-9618-49a9-a919-e43507315f44",
       "is_free": false,
       "price_value": 29.99,
       "price_formatted": "$29.99",
@@ -83778,7 +84074,7 @@
       "developer": "Pixile Studios",
       "base_product_id": "9N872VFSPPQL",
       "xbox_title_id": 1694250070,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.61337.14054958690749653.ac5de624-083d-4d6d-844f-9098e60e8a50.421cb2fb-989e-41d4-96ab-ea9b788c1ede",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.18082.14054958690749653.74dba118-f329-4772-acf5-0894954bd845.7e0086a2-7bb5-4ba7-b94e-48525efdc7e3",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -84182,7 +84478,7 @@
         "ultimate": "included"
       },
       "publisher": "NAISU",
-      "developer": "Nokta Games",
+      "developer": "Nokta Games, NAISU",
       "base_product_id": "9NR0GCBSLDW4",
       "xbox_title_id": 1702731390,
       "image_url": "https://store-images.s-microsoft.com/image/apps.9754.13763814357241001.e01392b6-0898-4953-8acf-030f03590bbb.2d058aa7-57d0-4163-be4d-0608ccd09296",
@@ -104052,5 +104348,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-08T02:05:31Z"
+  "generated_at": "2026-12-08T18:34:40Z"
 }
