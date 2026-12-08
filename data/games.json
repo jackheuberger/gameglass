@@ -1,5 +1,5 @@
 {
-  "count": 2816,
+  "count": 2817,
   "market": "US",
   "games": [
     {
@@ -88815,6 +88815,43 @@
       "removed_at": null
     },
     {
+      "id": "THEGRINCH2SAVINGCHRISTMAS",
+      "title": "The Grinch 2: Saving Christmas",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9NH5JM5SM6Z9"
+      ],
+      "xcloud_title_id": "THEGRINCH2SAVINGCHRISTMAS",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "included",
+        "starter": "purchase",
+        "ultimate": "included"
+      },
+      "publisher": "Outright Games Ltd.",
+      "developer": "Casual Brothers",
+      "base_product_id": "9NH5JM5SM6Z9",
+      "xbox_title_id": 1771716407,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.29886.13636474461247080.898fe3d5-5a7d-4e05-aaf8-bff065df33d5.842e7fb4-ebc4-4e61-af5d-6a531eb2d111",
+      "is_free": false,
+      "price_value": 39.99,
+      "price_formatted": "$39.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-08T02:05:31Z",
+      "last_changed_at": "2026-12-08T02:05:31Z",
+      "added_at": "2026-12-08T02:05:31Z",
+      "removed_at": null
+    },
+    {
       "id": "THEGRINCHCHRISTMASADVENTURES",
       "title": "The Grinch: Christmas Adventures",
       "streamable": true,
@@ -104015,5 +104052,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-07T08:20:26Z"
+  "generated_at": "2026-12-08T02:05:31Z"
 }

@@ -5382,3 +5382,4 @@
 {"kind":"price_changed","new_value":"$29.99","detail":"FreeStyle Football 2","xcloud_title_id":"FREESTYLEFOOTBALL2","run_id":439,"old_value":null,"tier_key":null,"game_id":"FREESTYLEFOOTBALL2","occurred_at":"2026-12-04T20:56:45Z"}
 {"kind":"game_removed","new_value":null,"detail":"Fortnite OG","xcloud_title_id":"9PC5KKHSMCT5","run_id":442,"old_value":null,"tier_key":null,"game_id":"9PC5KKHSMCT5","occurred_at":"2026-12-06T07:41:12Z"}
 {"kind":"game_added","new_value":null,"detail":"STAR WARS: Galactic Racer™","xcloud_title_id":"STARWARSGALACTICRACER","run_id":444,"old_value":null,"tier_key":null,"game_id":"STARWARSGALACTICRACER","occurred_at":"2026-12-07T08:20:26Z"}
+{"kind":"game_added","new_value":null,"detail":"The Grinch 2: Saving Christmas","xcloud_title_id":"THEGRINCH2SAVINGCHRISTMAS","run_id":445,"old_value":null,"tier_key":null,"game_id":"THEGRINCH2SAVINGCHRISTMAS","occurred_at":"2026-12-08T02:05:31Z"}
