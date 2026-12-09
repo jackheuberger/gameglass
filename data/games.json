@@ -1,5 +1,5 @@
 {
-  "count": 2825,
+  "count": 2837,
   "market": "US",
   "games": [
     {
@@ -806,6 +806,43 @@
       "removed_at": "2026-11-20T07:22:08Z"
     },
     {
+      "id": "9NP019G7NZXT",
+      "title": "Grand Theft Auto VI",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9NP019G7NZXT"
+      ],
+      "xcloud_title_id": null,
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Rockstar Games",
+      "developer": "Rockstar Games",
+      "base_product_id": "9NP019G7NZXT",
+      "xbox_title_id": null,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.182.14542422611289128.2df5f2de-8c5b-4180-adca-60031b66133a.ebf16897-415f-430c-8b57-c4cebc0b424d",
+      "is_free": false,
+      "price_value": 79.99,
+      "price_formatted": "$79.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-09T11:29:35Z",
+      "last_changed_at": "2026-12-09T11:29:35Z",
+      "added_at": "2026-12-09T11:29:35Z",
+      "removed_at": null
+    },
+    {
       "id": "9NSSDJRBX2HD",
       "title": "Fortnite Save the World",
       "streamable": true,
@@ -1005,6 +1042,43 @@
       "first_seen_at": "2026-07-10T16:11:29Z",
       "last_changed_at": "2026-07-10T16:11:29Z",
       "added_at": null,
+      "removed_at": null
+    },
+    {
+      "id": "9PN8DW2WTFF8",
+      "title": "Grand Theft Auto VI: Ultimate Edition",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9PN8DW2WTFF8"
+      ],
+      "xcloud_title_id": null,
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Rockstar Games",
+      "developer": "Rockstar Games",
+      "base_product_id": "9PN8DW2WTFF8",
+      "xbox_title_id": null,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.41323.13733243493197803.a3412f95-9af3-40d3-b286-9282abd1d7a8.f5e16de0-9778-417b-a644-877be3227990",
+      "is_free": false,
+      "price_value": 99.99,
+      "price_formatted": "$99.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-09T11:29:35Z",
+      "last_changed_at": "2026-12-09T11:29:35Z",
+      "added_at": "2026-12-09T11:29:35Z",
       "removed_at": null
     },
     {
@@ -10055,7 +10129,7 @@
       "developer": "KLab Inc.",
       "base_product_id": "9NNRNX65NKNB",
       "xbox_title_id": 1984504844,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.59057.13737467059315313.e03a21fb-e756-41d4-8eb4-b5b77882fd15.62fd9fc8-9caf-4af4-bc0c-14ebf4f8cef7",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.9685.13737467059315313.40bb856c-6cc3-42d0-9e7e-bb36658f10be.9415d519-1403-4709-8cc2-46396f14f3ca",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -10951,6 +11025,43 @@
       "first_seen_at": "2026-07-20T02:57:00Z",
       "last_changed_at": "2026-07-20T02:57:00Z",
       "added_at": "2026-07-20T02:57:00Z",
+      "removed_at": null
+    },
+    {
+      "id": "BORDERLANDS",
+      "title": "Borderlands",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "C0NDKFJXW9SZ"
+      ],
+      "xcloud_title_id": "BORDERLANDS",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "2K Games",
+      "developer": "Gearbox Software",
+      "base_product_id": "C0NDKFJXW9SZ",
+      "xbox_title_id": 2003969848,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.26829.64364220857593310.cf9aaeef-441f-4b6c-b1eb-ea5391dcf297.0592cec4-f133-4e1d-a899-671968bc6255",
+      "is_free": false,
+      "price_value": 19.99,
+      "price_formatted": "$19.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-09T11:29:35Z",
+      "last_changed_at": "2026-12-09T11:29:35Z",
+      "added_at": "2026-12-09T11:29:35Z",
       "removed_at": null
     },
     {
@@ -36541,6 +36652,43 @@
       "removed_at": null
     },
     {
+      "id": "GRANDTHEFTAUTOIV",
+      "title": "Grand Theft Auto IV",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "BRQ2SCZCTXF2"
+      ],
+      "xcloud_title_id": "GRANDTHEFTAUTOIV",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Rockstar Games",
+      "developer": "Rockstar North",
+      "base_product_id": "BRQ2SCZCTXF2",
+      "xbox_title_id": 379174015,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.18344.69304479265522151.5b8601c1-35b0-4bad-bcff-f51fb0ce43d8.addad03c-8295-4bb1-a2eb-47bee7b2b6d6",
+      "is_free": false,
+      "price_value": 19.99,
+      "price_formatted": "$19.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-09T11:29:35Z",
+      "last_changed_at": "2026-12-09T11:29:35Z",
+      "added_at": "2026-12-09T11:29:35Z",
+      "removed_at": null
+    },
+    {
       "id": "GRANDTHEFTAUTOONLINEXBOXSERIESXS",
       "title": "Grand Theft Auto Online (Xbox Series X|S)",
       "streamable": true,
@@ -51799,6 +51947,43 @@
       "removed_at": "2026-08-15T01:55:05Z"
     },
     {
+      "id": "MAFIAIIDEFINITIVEEDITION",
+      "title": "Mafia II: Definitive Edition",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9N000033SQDR"
+      ],
+      "xcloud_title_id": "MAFIAIIDEFINITIVEEDITION",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "2K",
+      "developer": "Hangar 13",
+      "base_product_id": "9N000033SQDR",
+      "xbox_title_id": 1964043658,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.61683.13864960736509568.2a74f3a7-54a5-49f9-95d1-579d46380a7f.2c930b87-48b5-4eb7-b295-0ec5643ba4d1",
+      "is_free": false,
+      "price_value": 29.99,
+      "price_formatted": "$29.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-09T11:29:35Z",
+      "last_changed_at": "2026-12-09T11:29:35Z",
+      "added_at": "2026-12-09T11:29:35Z",
+      "removed_at": null
+    },
+    {
       "id": "MAFIATHEOLDCOUNTRY",
       "title": "Mafia: The Old Country",
       "streamable": true,
@@ -52195,7 +52380,7 @@
       "developer": "Bungie",
       "base_product_id": "9PB32DKQKZDQ",
       "xbox_title_id": 1921177861,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.2716.14127061896385485.4ca65223-bc93-4cae-b18a-92e0b802ad57.e1522f8a-4452-4f87-9bfb-f4178786ff6b",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.17916.14127061896385485.5266b508-7ea5-41e0-9aa5-20f26ab2578e.eada85b0-974d-4830-880a-a7b319d8da33",
       "is_free": false,
       "price_value": 39.99,
       "price_formatted": "$39.99",
@@ -52828,6 +53013,117 @@
       "first_seen_at": "2026-11-19T20:46:28Z",
       "last_changed_at": "2026-11-19T20:46:28Z",
       "added_at": "2026-11-19T20:46:28Z",
+      "removed_at": null
+    },
+    {
+      "id": "MAXPAYNE",
+      "title": "Max Payne",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9NTGH3ZZ3PX3"
+      ],
+      "xcloud_title_id": "MAXPAYNE",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Rockstar Games",
+      "developer": "Remedy Entertainment",
+      "base_product_id": "9NTGH3ZZ3PX3",
+      "xbox_title_id": 1876225505,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.52705.14419175575848848.e46e3629-c348-4cec-a942-f6e5b9787f07.b2a1a52e-2707-4353-bc74-6ee29019df32",
+      "is_free": false,
+      "price_value": 14.99,
+      "price_formatted": "$14.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-09T11:29:35Z",
+      "last_changed_at": "2026-12-09T11:29:35Z",
+      "added_at": "2026-12-09T11:29:35Z",
+      "removed_at": null
+    },
+    {
+      "id": "MAXPAYNE2THEFALLOFMAXPAYNE",
+      "title": "Max Payne 2: The Fall of Max Payne",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9P8MQ0X518GC"
+      ],
+      "xcloud_title_id": "MAXPAYNE2THEFALLOFMAXPAYNE",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Rockstar Games",
+      "developer": "Remedy Entertainment",
+      "base_product_id": "9P8MQ0X518GC",
+      "xbox_title_id": 1943256869,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.50481.14089151663024496.6075db0f-edb1-4082-a79e-b4214f0a156f.d13102b1-564f-4b7e-9995-075b806b52dc",
+      "is_free": false,
+      "price_value": 14.99,
+      "price_formatted": "$14.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-09T11:29:35Z",
+      "last_changed_at": "2026-12-09T11:29:35Z",
+      "added_at": "2026-12-09T11:29:35Z",
+      "removed_at": null
+    },
+    {
+      "id": "MAXPAYNE3",
+      "title": "Max Payne 3",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9PFKHJH25TFF"
+      ],
+      "xcloud_title_id": "MAXPAYNE3",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Rockstar Games",
+      "developer": "Rockstar Studios",
+      "base_product_id": "9PFKHJH25TFF",
+      "xbox_title_id": 1689362557,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.44863.14198898838555112.d4f88445-c8a2-47e0-8f7a-b7f01afcbd0f.39d28dbc-0152-44bd-af34-2800694613d4",
+      "is_free": false,
+      "price_value": 19.99,
+      "price_formatted": "$19.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-09T11:29:35Z",
+      "last_changed_at": "2026-12-09T11:29:35Z",
+      "added_at": "2026-12-09T11:29:35Z",
       "removed_at": null
     },
     {
@@ -54197,6 +54493,43 @@
       "first_seen_at": "2026-07-10T16:11:29Z",
       "last_changed_at": "2026-07-10T22:11:03Z",
       "added_at": null,
+      "removed_at": null
+    },
+    {
+      "id": "MIDNIGHTCLUBLOSANGELESCOMPLETE",
+      "title": "Midnight Club: Los Angeles Complete",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "BV6WLXGS887C"
+      ],
+      "xcloud_title_id": "MIDNIGHTCLUBLOSANGELESCOMPLETE",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Rockstar Games",
+      "developer": "Rockstar San Diego",
+      "base_product_id": "BV6WLXGS887C",
+      "xbox_title_id": 233904820,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.52946.71350298517625882.d6b6dacc-0dd6-4551-a6d3-56e32bc8d96f.95690994-ce4c-4ee6-85ef-02ee1e8ec3af",
+      "is_free": false,
+      "price_value": 14.99,
+      "price_formatted": "$14.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-09T11:29:35Z",
+      "last_changed_at": "2026-12-09T11:29:35Z",
+      "added_at": "2026-12-09T11:29:35Z",
       "removed_at": null
     },
     {
@@ -72247,11 +72580,11 @@
       "xbox_title_id": 1875887673,
       "image_url": "https://store-images.s-microsoft.com/image/apps.22615.13912032882305919.700268e5-f83d-4744-bfd6-d01655264409.907147b8-91b5-4fea-bd8f-1db748888149",
       "is_free": false,
-      "price_value": 19.99,
-      "price_formatted": "$19.99",
+      "price_value": 2.99,
+      "price_formatted": "$2.99",
       "price_currency": "USD",
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-07-10T22:11:03Z",
+      "last_changed_at": "2026-12-09T11:29:35Z",
       "added_at": null,
       "removed_at": null
     },
@@ -76693,6 +77026,43 @@
       "first_seen_at": "2026-09-30T05:38:40Z",
       "last_changed_at": "2026-09-30T05:38:40Z",
       "added_at": "2026-09-30T05:38:40Z",
+      "removed_at": null
+    },
+    {
+      "id": "SIDMEIERSCIVILIZATIONVI",
+      "title": "Sid Meier's Civilization VI",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9N4RSG99KV1X"
+      ],
+      "xcloud_title_id": "SIDMEIERSCIVILIZATIONVI",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "2K",
+      "developer": "Firaxis Games / Aspyr Media, Inc.",
+      "base_product_id": "9N4RSG99KV1X",
+      "xbox_title_id": 1989106096,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.4672.13977311502771693.72aef738-75a3-4db8-97c9-280f3b8c4daa.9cc876a1-b7ec-4ecb-9231-06448c3b3100",
+      "is_free": false,
+      "price_value": 29.99,
+      "price_formatted": "$29.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-09T11:29:35Z",
+      "last_changed_at": "2026-12-09T11:29:35Z",
+      "added_at": "2026-12-09T11:29:35Z",
       "removed_at": null
     },
     {
@@ -91849,6 +92219,80 @@
       "removed_at": null
     },
     {
+      "id": "THEQUARRYFORXBOXONE",
+      "title": "The Quarry for Xbox One",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9N833N5FFF9P"
+      ],
+      "xcloud_title_id": "THEQUARRYFORXBOXONE",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "included",
+        "starter": "purchase",
+        "ultimate": "included"
+      },
+      "publisher": "2K",
+      "developer": "Supermassive Games",
+      "base_product_id": "9N833N5FFF9P",
+      "xbox_title_id": 1731121397,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.7513.14052892748053496.f9ce8da1-6b92-455c-aa03-40ea280c0711.e684b9c0-46b2-49ae-a49e-bf239432aa3a",
+      "is_free": false,
+      "price_value": 59.99,
+      "price_formatted": "$59.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-09T11:29:35Z",
+      "last_changed_at": "2026-12-09T11:29:35Z",
+      "added_at": "2026-12-09T11:29:35Z",
+      "removed_at": null
+    },
+    {
+      "id": "THEQUARRYFORXBOXSERIESXS",
+      "title": "The Quarry for Xbox Series X|S",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9N5HDNDWVV34"
+      ],
+      "xcloud_title_id": "THEQUARRYFORXBOXSERIESXS",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "included",
+        "starter": "purchase",
+        "ultimate": "included"
+      },
+      "publisher": "2K",
+      "developer": "Supermassive Games",
+      "base_product_id": "9N5HDNDWVV34",
+      "xbox_title_id": 1843694822,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.7513.14038210256617281.718025ad-8038-4f6e-bc37-d05905bf2f47.6c7ce26d-215a-4c06-8387-9f59becbb54e",
+      "is_free": false,
+      "price_value": 69.99,
+      "price_formatted": "$69.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-09T11:29:35Z",
+      "last_changed_at": "2026-12-09T11:29:35Z",
+      "added_at": "2026-12-09T11:29:35Z",
+      "removed_at": null
+    },
+    {
       "id": "THERAMENSENSEI",
       "title": "The Ramen Sensei",
       "streamable": true,
@@ -98209,7 +98653,7 @@
     {
       "id": "UNTITLEDGOOSEGAME",
       "title": "Untitled Goose Game",
-      "streamable": true,
+      "streamable": false,
       "market": "US",
       "product_ids": [
         "9MVTCTDTHH23"
@@ -98239,9 +98683,9 @@
       "price_formatted": "$19.99",
       "price_currency": "USD",
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-07-10T22:11:03Z",
+      "last_changed_at": "2026-12-09T11:29:35Z",
       "added_at": null,
-      "removed_at": null
+      "removed_at": "2026-12-09T11:29:35Z"
     },
     {
       "id": "UNTOTHEEND",
@@ -104348,5 +104792,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-08T18:34:40Z"
+  "generated_at": "2026-12-09T11:29:35Z"
 }
