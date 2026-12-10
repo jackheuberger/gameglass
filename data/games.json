@@ -1,5 +1,5 @@
 {
-  "count": 2838,
+  "count": 2842,
   "market": "US",
   "games": [
     {
@@ -4845,7 +4845,7 @@
       "developer": "Embark Studios",
       "base_product_id": "9NDF1F263RZ4",
       "xbox_title_id": 2118292977,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.17586.13550041517005289.162a8df2-02cb-474f-8bc8-1eb52f8c5b26.d0e90c87-57c6-49cb-b808-447ff6e02c3b",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.36570.13550041517005289.7fadc0f3-d2fc-4247-87c6-e0770d2479e6.1a167d12-e36b-44bd-99ce-9b529490bcac",
       "is_free": false,
       "price_value": 39.99,
       "price_formatted": "$39.99",
@@ -9471,6 +9471,117 @@
       "first_seen_at": "2026-07-10T16:11:29Z",
       "last_changed_at": "2026-07-10T22:11:03Z",
       "added_at": null,
+      "removed_at": null
+    },
+    {
+      "id": "BIOSHOCK2LEGACYEDITION",
+      "title": "BioShock 2: Legacy Edition",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "BP8T903FZL2X"
+      ],
+      "xcloud_title_id": "BIOSHOCK2LEGACYEDITION",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "included",
+        "starter": "purchase",
+        "ultimate": "included"
+      },
+      "publisher": "2K",
+      "developer": "2K Boston, 2K Australia, Blind Squirrel",
+      "base_product_id": "BP8T903FZL2X",
+      "xbox_title_id": 996030243,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.41324.68428394162202703.0dbea067-d60e-461d-93c4-1d77dea1cd2a.ef5a129c-7a50-4f44-86ba-693f0a65e5f8",
+      "is_free": false,
+      "price_value": 19.99,
+      "price_formatted": "$19.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-10T22:51:20Z",
+      "last_changed_at": "2026-12-10T22:51:20Z",
+      "added_at": "2026-12-10T22:51:20Z",
+      "removed_at": null
+    },
+    {
+      "id": "BIOSHOCKINFINITELEGACYEDITION",
+      "title": "BioShock Infinite: Legacy Edition",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "BTC8BR7V276X"
+      ],
+      "xcloud_title_id": "BIOSHOCKINFINITELEGACYEDITION",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "included",
+        "starter": "purchase",
+        "ultimate": "included"
+      },
+      "publisher": "2K",
+      "developer": "Blind Squirrel Games",
+      "base_product_id": "BTC8BR7V276X",
+      "xbox_title_id": 699731308,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.8533.70803643320167611.124bf4f3-f51d-4a9a-8d86-d75f1b18776e.0be41d9a-16db-4a34-b924-68cbea20ce15",
+      "is_free": false,
+      "price_value": 19.99,
+      "price_formatted": "$19.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-10T22:51:20Z",
+      "last_changed_at": "2026-12-10T22:51:20Z",
+      "added_at": "2026-12-10T22:51:20Z",
+      "removed_at": null
+    },
+    {
+      "id": "BIOSHOCKLEGACYEDITION",
+      "title": "BioShock: Legacy Edition",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "BNCBCS5RJWH7"
+      ],
+      "xcloud_title_id": "BIOSHOCKLEGACYEDITION",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "included",
+        "starter": "purchase",
+        "ultimate": "included"
+      },
+      "publisher": "2K",
+      "developer": "Blind Squirrel Games",
+      "base_product_id": "BNCBCS5RJWH7",
+      "xbox_title_id": 367004125,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.56733.67843716406394594.40c7cbec-b1dd-49d3-b179-44128c970fe2.07910a58-54fb-42c4-996f-d096d4cadb48",
+      "is_free": false,
+      "price_value": 19.99,
+      "price_formatted": "$19.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-10T22:51:20Z",
+      "last_changed_at": "2026-12-10T22:51:20Z",
+      "added_at": "2026-12-10T22:51:20Z",
       "removed_at": null
     },
     {
@@ -60623,6 +60734,43 @@
       "removed_at": null
     },
     {
+      "id": "NINJABASEBALLLEAGUEMANBASESLOADED",
+      "title": "Ninja Baseball League-Man: Bases Loaded",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9ND4071SL968"
+      ],
+      "xcloud_title_id": "NINJABASEBALLLEAGUEMANBASESLOADED",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "CITY CONNECTION",
+      "developer": "IREM , CITY CONNECTION",
+      "base_product_id": "9ND4071SL968",
+      "xbox_title_id": 2123672944,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.14946.13551676751779479.8f79c7c8-b473-4b53-a876-e4b40822eb8b.ec1e5208-34da-4c70-91f8-c4f4a35ef45b",
+      "is_free": false,
+      "price_value": 29.99,
+      "price_formatted": "$29.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-10T22:51:20Z",
+      "last_changed_at": "2026-12-10T22:51:20Z",
+      "added_at": "2026-12-10T22:51:20Z",
+      "removed_at": null
+    },
+    {
       "id": "NINJAGAIDEN2BLACK",
       "title": "NINJA GAIDEN 2 Black",
       "streamable": true,
@@ -73836,7 +73984,7 @@
       "developer": "Double Eleven Ltd. / Facepunch Studios Limited.",
       "base_product_id": "9PJVJ4WF031H",
       "xbox_title_id": 893395429,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.10302.14279102623462478.35a6729c-674b-49c9-a3f5-efcad7c8a46b.959e16cf-1459-4051-b27b-35ea3f7e108b",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.6107.14279102623462478.811a6ed1-1a33-43a8-a844-4c6205f09569.edebae44-b13f-4369-8ceb-983490112050",
       "is_free": false,
       "price_value": 49.99,
       "price_formatted": "$49.99",
@@ -97976,7 +98124,7 @@
       "developer": "XTEN Limited",
       "base_product_id": "9NBBQK8PR7D6",
       "xbox_title_id": 1961670808,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.1266.13516181029521925.04640a52-70ff-41f3-9ce9-1818d426fe61.520b8ffa-c40b-4418-93b9-314da9cc387d",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.22091.13516181029521925.d7f06dd3-5c53-4606-9cad-d4c84cca6d70.e993a455-c1be-45b4-8da3-42b2aee60b02",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -104829,5 +104977,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-10T03:07:13Z"
+  "generated_at": "2026-12-10T22:51:20Z"
 }
