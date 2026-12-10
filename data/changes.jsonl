@@ -5406,3 +5406,4 @@
 {"kind":"game_added","new_value":null,"detail":"The Quarry for Xbox One","xcloud_title_id":"THEQUARRYFORXBOXONE","run_id":447,"old_value":null,"tier_key":null,"game_id":"THEQUARRYFORXBOXONE","occurred_at":"2026-12-09T11:29:35Z"}
 {"kind":"game_added","new_value":null,"detail":"Sid Meier's Civilization VI","xcloud_title_id":"SIDMEIERSCIVILIZATIONVI","run_id":447,"old_value":null,"tier_key":null,"game_id":"SIDMEIERSCIVILIZATIONVI","occurred_at":"2026-12-09T11:29:35Z"}
 {"kind":"game_removed","new_value":null,"detail":"Untitled Goose Game","xcloud_title_id":"UNTITLEDGOOSEGAME","run_id":447,"old_value":null,"tier_key":null,"game_id":"UNTITLEDGOOSEGAME","occurred_at":"2026-12-09T11:29:35Z"}
+{"kind":"game_added","new_value":null,"detail":"Schedule I (Game Preview)","xcloud_title_id":"SCHEDULEI","run_id":448,"old_value":null,"tier_key":null,"game_id":"SCHEDULEI","occurred_at":"2026-12-10T03:07:13Z"}
