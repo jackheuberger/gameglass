@@ -1,5 +1,5 @@
 {
-  "count": 2842,
+  "count": 2844,
   "market": "US",
   "games": [
     {
@@ -9474,6 +9474,43 @@
       "removed_at": null
     },
     {
+      "id": "BIOSHOCK2",
+      "title": "BioShock 2",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "BVXR4C8LTHS1"
+      ],
+      "xcloud_title_id": "BIOSHOCK2",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "2K Games",
+      "developer": "2K Marin",
+      "base_product_id": "BVXR4C8LTHS1",
+      "xbox_title_id": 799028110,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.31169.71201484295719234.3fd6bf33-c877-457c-bb99-cd0909ae2c4c.344b265a-8383-43c9-af72-1e7f3f6401ab",
+      "is_free": false,
+      "price_value": 19.99,
+      "price_formatted": "$19.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-11T15:14:18Z",
+      "last_changed_at": "2026-12-11T15:14:18Z",
+      "added_at": "2026-12-11T15:14:18Z",
+      "removed_at": null
+    },
+    {
       "id": "BIOSHOCK2LEGACYEDITION",
       "title": "BioShock 2: Legacy Edition",
       "streamable": true,
@@ -9508,6 +9545,43 @@
       "first_seen_at": "2026-12-10T22:51:20Z",
       "last_changed_at": "2026-12-10T22:51:20Z",
       "added_at": "2026-12-10T22:51:20Z",
+      "removed_at": null
+    },
+    {
+      "id": "BIOSHOCKINFINITE",
+      "title": "BioShock Infinite",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "C4XX6JL0N0DM"
+      ],
+      "xcloud_title_id": "BIOSHOCKINFINITE",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "2K Games",
+      "developer": "Irrational Games",
+      "base_product_id": "C4XX6JL0N0DM",
+      "xbox_title_id": 149827734,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.26215.67464002826651900.5ac05a93-3cb3-46b8-ae2a-db17dc2eb01e.ecc398cc-6a7b-4e5f-8284-78796581e338",
+      "is_free": false,
+      "price_value": 29.99,
+      "price_formatted": "$29.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-11T15:14:18Z",
+      "last_changed_at": "2026-12-11T15:14:18Z",
+      "added_at": "2026-12-11T15:14:18Z",
       "removed_at": null
     },
     {
@@ -52713,7 +52787,7 @@
       "developer": "NetEase Games",
       "base_product_id": "9N8PMW7QMD3D",
       "xbox_title_id": 1794906646,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.24127.14045436403630681.1d058d2b-7554-4bec-b27c-dcaf6e775ea1.acb946e0-d2cf-4f2d-ba99-c0711f399b6a",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.29041.14045436403630681.776760ff-62f4-4505-8fec-12902142bc01.952fa7ba-701c-48eb-95cb-d79333a9d641",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -64277,7 +64351,7 @@
     {
       "id": "PATHOFEXILE2GAMEPREVIEW",
       "title": "Path of Exile 2 Early Access Supporter Packs",
-      "streamable": true,
+      "streamable": false,
       "market": "US",
       "product_ids": [
         "9PMPCBVDW9FJ"
@@ -64307,9 +64381,9 @@
       "price_formatted": "$29.99",
       "price_currency": "USD",
       "first_seen_at": "2026-11-12T07:16:38Z",
-      "last_changed_at": "2026-11-12T07:16:38Z",
+      "last_changed_at": "2026-12-11T15:14:18Z",
       "added_at": "2026-11-12T07:16:38Z",
-      "removed_at": null
+      "removed_at": "2026-12-11T15:14:18Z"
     },
     {
       "id": "PATHOFGIANTS",
@@ -104977,5 +105051,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-10T22:51:20Z"
+  "generated_at": "2026-12-11T15:14:18Z"
 }
