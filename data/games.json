@@ -4804,7 +4804,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "idoz & phops",
       "base_product_id": "9P3MGM8ZCS5D",
       "xbox_title_id": 2099466588,
@@ -10939,7 +10939,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Exit 73 Games",
       "base_product_id": "9PBTFFLF6D2T",
       "xbox_title_id": 1892576814,
@@ -14191,7 +14191,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Sunhead Games",
       "base_product_id": "9NJ2XXPJVDRD",
       "xbox_title_id": 1788708666,
@@ -15486,7 +15486,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "General Interactive Co.",
       "base_product_id": "9NV2VTVG0L31",
       "xbox_title_id": 1776631909,
@@ -23504,7 +23504,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Pocket Trap",
       "base_product_id": "9NBHQSQ3621M",
       "xbox_title_id": 1823452826,
@@ -29792,7 +29792,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": " Endlessfluff Games",
       "base_product_id": "9PL4HXW1H502",
       "xbox_title_id": 1983258838,
@@ -32533,7 +32533,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Studio Thunderhorse",
       "base_product_id": "9MZNFF29W9ZX",
       "xbox_title_id": 2102939252,
@@ -32712,7 +32712,7 @@
         "starter": "purchase",
         "ultimate": "included"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "HopFrog",
       "base_product_id": "9MV2S7Q5PHSW",
       "xbox_title_id": 1804966091,
@@ -35194,7 +35194,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Old Moon",
       "base_product_id": "9PJ2FC2LK9QD",
       "xbox_title_id": 1881258316,
@@ -43259,7 +43259,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Happy Ray Games",
       "base_product_id": "9P91S5ZL1P4D",
       "xbox_title_id": 1627000312,
@@ -43882,7 +43882,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Nikko Nikko",
       "base_product_id": "9PKV7B0XXPK4",
       "xbox_title_id": 1817127941,
@@ -44400,7 +44400,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": " Nullpointer Games",
       "base_product_id": "9NCFNFTSBM96",
       "xbox_title_id": 1797613403,
@@ -54740,7 +54740,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Jacob Dzwinel",
       "base_product_id": "9PH1Q5TKPQCQ",
       "xbox_title_id": 2099446354,
@@ -55185,7 +55185,7 @@
         "starter": "purchase",
         "ultimate": "included"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Meowza Games Inc",
       "base_product_id": "9NBPNW2JQNCD",
       "xbox_title_id": 2051473600,
@@ -56996,7 +56996,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Black Mermaid",
       "base_product_id": "9P77VD8MGJX8",
       "xbox_title_id": 1884090207,
@@ -60133,7 +60133,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Studio Floris Kaayk",
       "base_product_id": "9PBGCRBQKXTP",
       "xbox_title_id": 1739308504,
@@ -62557,7 +62557,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": " Thomas Moon Kang",
       "base_product_id": "9N4K8K2ZGF1L",
       "xbox_title_id": 1756731867,
@@ -64350,11 +64350,12 @@
     },
     {
       "id": "PATHOFEXILE2GAMEPREVIEW",
-      "title": "Path of Exile 2 Early Access Supporter Packs",
-      "streamable": false,
+      "title": "Path of Exile 2",
+      "streamable": true,
       "market": "US",
       "product_ids": [
-        "9PMPCBVDW9FJ"
+        "9PMPCBVDW9FJ",
+        "9ND8N4RW5GHX"
       ],
       "xcloud_title_id": "PATHOFEXILE2GAMEPREVIEW",
       "programs": [
@@ -64373,17 +64374,17 @@
       },
       "publisher": "Grinding Gear Games",
       "developer": "Grinding Gear Games",
-      "base_product_id": "9PMPCBVDW9FJ",
-      "xbox_title_id": null,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.28599.14371221830292206.20e92365-8898-4f02-9991-d18a51492d7e.042b22b0-23c7-4cb9-ba81-dfe3202796db",
+      "base_product_id": "9ND8N4RW5GHX",
+      "xbox_title_id": 1651188120,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.43252.13552671025471321.b17538a0-32e2-44bf-8b93-b09ffe80ef71.7d53035b-7210-44e8-9cec-6e8d921ed4ba",
       "is_free": false,
-      "price_value": 29.99,
-      "price_formatted": "$29.99",
+      "price_value": 0.0,
+      "price_formatted": "$0.00",
       "price_currency": "USD",
       "first_seen_at": "2026-11-12T07:16:38Z",
-      "last_changed_at": "2026-12-11T15:14:18Z",
-      "added_at": "2026-11-12T07:16:38Z",
-      "removed_at": "2026-12-11T15:14:18Z"
+      "last_changed_at": "2026-12-12T09:40:17Z",
+      "added_at": "2026-12-12T09:40:17Z",
+      "removed_at": null
     },
     {
       "id": "PATHOFGIANTS",
@@ -68282,7 +68283,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": " Bounding Box Software Inc.",
       "base_product_id": "9MZRSLLWKWDV",
       "xbox_title_id": 2116922454,
@@ -68504,7 +68505,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": " Sector D2",
       "base_product_id": "9NQ73XB1Q5ZG",
       "xbox_title_id": 2147115693,
@@ -68615,7 +68616,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Adam Kareem",
       "base_product_id": "9PG2TC6Z3WS5",
       "xbox_title_id": 1676570198,
@@ -72241,7 +72242,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Simon Boxer, Twice Different",
       "base_product_id": "9MZCCHNRK9R1",
       "xbox_title_id": 1619865604,
@@ -73277,7 +73278,7 @@
         "starter": "purchase",
         "ultimate": "included"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Catch & Release, LLC",
       "base_product_id": "9N491626R5XP",
       "xbox_title_id": 1850415990,
@@ -77384,7 +77385,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "rose-engine",
       "base_product_id": "9PLF2RS7JRZL",
       "xbox_title_id": 1916393313,
@@ -78305,7 +78306,7 @@
         "starter": "included",
         "ultimate": "included"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "MegaCrit",
       "base_product_id": "9P6W46XMDJM5",
       "xbox_title_id": 2093000869,
@@ -83663,7 +83664,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Summerfall Studios",
       "base_product_id": "9MWN6NJKLFB7",
       "xbox_title_id": 1681653389,
@@ -85361,7 +85362,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Supra Games",
       "base_product_id": "9PN6MTJX8LZD",
       "xbox_title_id": 1839740207,
@@ -85398,7 +85399,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Supra Games UG",
       "base_product_id": "9P5RS5065835",
       "xbox_title_id": 1733990238,
@@ -91908,7 +91909,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "White Paper Games",
       "base_product_id": "9PNV1L1M09P6",
       "xbox_title_id": 1814296294,
@@ -92171,7 +92172,7 @@
       "developer": "Red Barrels",
       "base_product_id": "9NR13RF1V2WV",
       "xbox_title_id": 2103516179,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.41552.13759164993259851.afe3e81c-3f73-456d-8531-4dcf681989bc.60a6f66c-3895-483e-920e-be3954914ad2",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.42954.13759164993259851.ca32dbce-4ad8-44c6-8fed-a1ac2755954f.67eb79c7-4629-441a-b096-84d0b745c53f",
       "is_free": false,
       "price_value": 39.99,
       "price_formatted": "$39.99",
@@ -94016,7 +94017,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Moonlight Kids",
       "base_product_id": "9NR8ZBSJQ4FD",
       "xbox_title_id": 2092946250,
@@ -98858,7 +98859,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Studio Pixel Punk",
       "base_product_id": "9P31WJ3N46KB",
       "xbox_title_id": 1691837448,
@@ -102152,7 +102153,7 @@
         "starter": "purchase",
         "ultimate": "included"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Bontemps Games",
       "base_product_id": "9P2F4C1XFZJ4",
       "xbox_title_id": 2069929532,
@@ -103075,7 +103076,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Dead Mage",
       "base_product_id": "9P5KTTRZVS9W",
       "xbox_title_id": 1781945767,
@@ -105051,5 +105052,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-11T15:14:18Z"
+  "generated_at": "2026-12-12T09:40:17Z"
 }
