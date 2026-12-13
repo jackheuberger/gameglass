@@ -55960,7 +55960,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Pocketwatch Games",
       "base_product_id": "9P692DQM7N3J",
       "xbox_title_id": 1680671926,
@@ -98750,7 +98750,7 @@
         "starter": "included",
         "ultimate": "included"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": " Witch Beam",
       "base_product_id": "9NH5HN11FG4M",
       "xbox_title_id": 1880727250,
@@ -100302,7 +100302,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": "Greg Lobanov",
       "base_product_id": "9ND3Z0QH0NKB",
       "xbox_title_id": 1713876987,
@@ -102412,7 +102412,7 @@
         "starter": "purchase",
         "ultimate": "purchase"
       },
-      "publisher": "Humble Games",
+      "publisher": "Balor Games",
       "developer": " Sneaky Bastards",
       "base_product_id": "9NFF0GQ68HBG",
       "xbox_title_id": 2044072960,
@@ -105052,5 +105052,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-12T09:40:17Z"
+  "generated_at": "2026-12-13T04:32:48Z"
 }
