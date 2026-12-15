@@ -9476,7 +9476,7 @@
     {
       "id": "BIOSHOCK2",
       "title": "BioShock 2",
-      "streamable": true,
+      "streamable": false,
       "market": "US",
       "product_ids": [
         "BVXR4C8LTHS1"
@@ -9506,9 +9506,9 @@
       "price_formatted": "$19.99",
       "price_currency": "USD",
       "first_seen_at": "2026-12-11T15:14:18Z",
-      "last_changed_at": "2026-12-11T15:14:18Z",
+      "last_changed_at": "2026-12-15T14:03:18Z",
       "added_at": "2026-12-11T15:14:18Z",
-      "removed_at": null
+      "removed_at": "2026-12-15T14:03:18Z"
     },
     {
       "id": "BIOSHOCK2LEGACYEDITION",
@@ -9550,7 +9550,7 @@
     {
       "id": "BIOSHOCKINFINITE",
       "title": "BioShock Infinite",
-      "streamable": true,
+      "streamable": false,
       "market": "US",
       "product_ids": [
         "C4XX6JL0N0DM"
@@ -9580,9 +9580,9 @@
       "price_formatted": "$29.99",
       "price_currency": "USD",
       "first_seen_at": "2026-12-11T15:14:18Z",
-      "last_changed_at": "2026-12-11T15:14:18Z",
+      "last_changed_at": "2026-12-15T14:03:18Z",
       "added_at": "2026-12-11T15:14:18Z",
-      "removed_at": null
+      "removed_at": "2026-12-15T14:03:18Z"
     },
     {
       "id": "BIOSHOCKINFINITELEGACYEDITION",
@@ -28469,7 +28469,7 @@
       "developer": "Darkflow Software",
       "base_product_id": "9NHKL695M9F2",
       "xbox_title_id": 1744726864,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.43711.13628462776883363.b5671ab7-c80f-40e6-93ba-83e5efc0e1a5.ec42daf2-e2ea-4298-922b-b4d9c26e7b10",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.34410.13628462776883363.92972fdd-d8d6-426e-94a0-00cd18eb498d.23704789-94cb-43b9-9e38-56c400a181cd",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -68102,7 +68102,7 @@
       "developer": "Omeda Studios Limited",
       "base_product_id": "9NKVBTRRWH6V",
       "xbox_title_id": 1994868821,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.13473.13653755876663909.fcb5717a-3372-4c4c-bbba-b5be295370d2.a18f0a8c-2f01-4fb3-ac14-75012a1836a2",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.46515.13653755876663909.08c90c69-f8d3-44c7-9f44-b822bdb84edd.187aeab4-a8d0-416a-ad5e-6ed36866fead",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -105052,5 +105052,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-14T14:14:07Z"
+  "generated_at": "2026-12-15T14:03:18Z"
 }
