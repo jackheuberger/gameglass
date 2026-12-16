@@ -101454,7 +101454,7 @@
       "developer": "Gaijin Distribution Kft",
       "base_product_id": "BX1DTCBD1HXJ",
       "xbox_title_id": 171869406,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.28781.63381296256995371.63fd92c7-ca2f-4730-a89d-ce2b9c6e5a2b.aa326692-8613-4caa-a624-b1e99e495e63",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.24767.63381296256995371.be17fee6-2c85-4df9-885e-06e3d70f9a1b.cdbd9c7a-a3a6-429d-9532-aef709f899ef",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -105237,5 +105237,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-16T08:41:30Z"
+  "generated_at": "2026-12-16T21:10:33Z"
 }
