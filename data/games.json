@@ -1,5 +1,5 @@
 {
-  "count": 2844,
+  "count": 2849,
   "market": "US",
   "games": [
     {
@@ -4853,6 +4853,43 @@
       "first_seen_at": "2026-07-10T16:11:29Z",
       "last_changed_at": "2026-12-04T08:01:18Z",
       "added_at": null,
+      "removed_at": null
+    },
+    {
+      "id": "ARCTICEGGS",
+      "title": "Arctic Eggs",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9NZL49BL5GDZ"
+      ],
+      "xcloud_title_id": "ARCTICEGGS",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "CRITICAL REFLEX",
+      "developer": "The Water Museum, cockydoody, abmarnie, Cameron Ginex",
+      "base_product_id": "9NZL49BL5GDZ",
+      "xbox_title_id": 1707373283,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.61466.14474050646209362.154ec29f-e784-47b8-a817-9789225c76f9.2a977b95-82a7-4605-8cb9-c8d66fbc4e43",
+      "is_free": false,
+      "price_value": 9.99,
+      "price_formatted": "$9.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-16T08:41:30Z",
+      "last_changed_at": "2026-12-16T08:41:30Z",
+      "added_at": "2026-12-16T08:41:30Z",
       "removed_at": null
     },
     {
@@ -17570,6 +17607,43 @@
       "first_seen_at": "2026-07-10T16:11:29Z",
       "last_changed_at": "2026-07-10T22:11:03Z",
       "added_at": null,
+      "removed_at": null
+    },
+    {
+      "id": "CORNERSHOPNIGHTSHIFT",
+      "title": "Corner Shop: NightShift",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9NVN2T9D87FF"
+      ],
+      "xcloud_title_id": "CORNERSHOPNIGHTSHIFT",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "PlayWay S.A.",
+      "developer": "Console Labs S.A / Live Motion Games",
+      "base_product_id": "9NVN2T9D87FF",
+      "xbox_title_id": 1827889846,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.54250.14391392336560552.9dfd2431-be3f-4afc-b8ba-5a170411a48f.4ce3a315-c683-4d7e-aff5-59fea6d964e4",
+      "is_free": false,
+      "price_value": 19.99,
+      "price_formatted": "$19.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-16T08:41:30Z",
+      "last_changed_at": "2026-12-16T08:41:30Z",
+      "added_at": "2026-12-16T08:41:30Z",
       "removed_at": null
     },
     {
@@ -38167,6 +38241,43 @@
       "removed_at": null
     },
     {
+      "id": "GUNSOFESCHATON",
+      "title": "Guns of Eschaton",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9NC7Z1Z6HW8R"
+      ],
+      "xcloud_title_id": "GUNSOFESCHATON",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "4Divinity",
+      "developer": "Eschatology Entertainment",
+      "base_product_id": "9NC7Z1Z6HW8R",
+      "xbox_title_id": 1910729758,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.27265.13568692197935644.25931e0c-2d6f-4881-a9ae-0b7e09770afd.12f6f906-b164-4c53-b708-cc54c493c259",
+      "is_free": false,
+      "price_value": 49.99,
+      "price_formatted": "$49.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-16T08:41:30Z",
+      "last_changed_at": "2026-12-16T08:41:30Z",
+      "added_at": "2026-12-16T08:41:30Z",
+      "removed_at": null
+    },
+    {
       "id": "HADES",
       "title": "Hades",
       "streamable": true,
@@ -42338,7 +42449,7 @@
       "developer": "No Brakes Games",
       "base_product_id": "BSMZH25V6V46",
       "xbox_title_id": 312881568,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.30824.69811231537758929.fc90ef4a-ab04-4596-8db8-fa6120f06b6b.d6da34fe-7499-4231-bd77-83df6499cc75",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.59825.69811231537758929.8bcd473b-e74d-4560-b091-8192d8c83976.a026da97-7942-462f-82f7-78f895e3da6b",
       "is_free": false,
       "price_value": 24.99,
       "price_formatted": "$24.99",
@@ -63894,7 +64005,7 @@
       "developer": "Pocketpair",
       "base_product_id": "9NKV34XDW014",
       "xbox_title_id": 1797327516,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.45491.13654268679289325.ececb946-5639-4e77-b347-9d188d4e7e02.d4615c02-237f-4ec6-8ec6-a84aaeed586f",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.30111.13654268679289325.11de7be6-9f28-483c-94f9-43dfd64175dc.5fdce5d0-1a1e-4091-afbf-3756842ccb72",
       "is_free": false,
       "price_value": 29.99,
       "price_formatted": "$29.99",
@@ -69329,6 +69440,43 @@
       "first_seen_at": "2026-07-10T16:11:29Z",
       "last_changed_at": "2026-07-10T22:11:03Z",
       "added_at": null,
+      "removed_at": null
+    },
+    {
+      "id": "QUEENSDOMAIN",
+      "title": "Queen's Domain",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9N98V6N3PXKK"
+      ],
+      "xcloud_title_id": "QUEENSDOMAIN",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Future Friends Games",
+      "developer": "Freshly Baked Games LLC",
+      "base_product_id": "9N98V6N3PXKK",
+      "xbox_title_id": 1633269754,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.13563.13541460153402080.ccacc90e-fc39-411e-b7ba-555937d69e79.e3a6c9e9-9289-4eaf-a25f-668d194df1ed",
+      "is_free": false,
+      "price_value": 19.99,
+      "price_formatted": "$19.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-16T08:41:30Z",
+      "last_changed_at": "2026-12-16T08:41:30Z",
+      "added_at": "2026-12-16T08:41:30Z",
       "removed_at": null
     },
     {
@@ -93958,6 +94106,43 @@
       "removed_at": null
     },
     {
+      "id": "THEWALKINGTRADE",
+      "title": "The Walking Trade",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9NXC038SK8VP"
+      ],
+      "xcloud_title_id": "THEWALKINGTRADE",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "PlayWay S.A.",
+      "developer": "Console Labs S.A / Microwave Games",
+      "base_product_id": "9NXC038SK8VP",
+      "xbox_title_id": 1946649123,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.18937.14432481906225438.499bca74-e5cd-4820-b1d8-4166c60c6e10.7ccb1c95-776d-442e-9b8f-049fbfd46add",
+      "is_free": false,
+      "price_value": 11.99,
+      "price_formatted": "$11.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-16T08:41:30Z",
+      "last_changed_at": "2026-12-16T08:41:30Z",
+      "added_at": "2026-12-16T08:41:30Z",
+      "removed_at": null
+    },
+    {
       "id": "THEWANDERINGVILLAGEGAMEPREVIEW",
       "title": "The Wandering Village",
       "streamable": true,
@@ -105052,5 +105237,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-15T14:03:18Z"
+  "generated_at": "2026-12-16T08:41:30Z"
 }

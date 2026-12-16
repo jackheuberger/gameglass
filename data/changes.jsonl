@@ -5419,3 +5419,8 @@
 {"kind":"game_removed","new_value":null,"detail":"Boomerang Fu","xcloud_title_id":"BOOMERANGFU","run_id":453,"old_value":null,"tier_key":null,"game_id":"BOOMERANGFU","occurred_at":"2026-12-13T21:44:05Z"}
 {"kind":"game_removed","new_value":null,"detail":"BioShock 2","xcloud_title_id":"BIOSHOCK2","run_id":455,"old_value":null,"tier_key":null,"game_id":"BIOSHOCK2","occurred_at":"2026-12-15T14:03:18Z"}
 {"kind":"game_removed","new_value":null,"detail":"BioShock Infinite","xcloud_title_id":"BIOSHOCKINFINITE","run_id":455,"old_value":null,"tier_key":null,"game_id":"BIOSHOCKINFINITE","occurred_at":"2026-12-15T14:03:18Z"}
+{"kind":"game_added","new_value":null,"detail":"Arctic Eggs","xcloud_title_id":"ARCTICEGGS","run_id":456,"old_value":null,"tier_key":null,"game_id":"ARCTICEGGS","occurred_at":"2026-12-16T08:41:30Z"}
+{"kind":"game_added","new_value":null,"detail":"Corner Shop: NightShift","xcloud_title_id":"CORNERSHOPNIGHTSHIFT","run_id":456,"old_value":null,"tier_key":null,"game_id":"CORNERSHOPNIGHTSHIFT","occurred_at":"2026-12-16T08:41:30Z"}
+{"kind":"game_added","new_value":null,"detail":"Guns of Eschaton","xcloud_title_id":"GUNSOFESCHATON","run_id":456,"old_value":null,"tier_key":null,"game_id":"GUNSOFESCHATON","occurred_at":"2026-12-16T08:41:30Z"}
+{"kind":"game_added","new_value":null,"detail":"The Walking Trade","xcloud_title_id":"THEWALKINGTRADE","run_id":456,"old_value":null,"tier_key":null,"game_id":"THEWALKINGTRADE","occurred_at":"2026-12-16T08:41:30Z"}
+{"kind":"game_added","new_value":null,"detail":"Queen's Domain","xcloud_title_id":"QUEENSDOMAIN","run_id":456,"old_value":null,"tier_key":null,"game_id":"QUEENSDOMAIN","occurred_at":"2026-12-16T08:41:30Z"}
