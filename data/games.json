@@ -17241,7 +17241,7 @@
     },
     {
       "id": "CONSCRIPT",
-      "title": "CONSCRIPT",
+      "title": "CONSCRIPT: Director's Cut",
       "streamable": true,
       "market": "US",
       "product_ids": [
@@ -17266,7 +17266,7 @@
       "developer": "Jordan Mochi, Catchweight Studio",
       "base_product_id": "9N0H799Q8Q1V",
       "xbox_title_id": 1841498671,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.11135.13921136372397111.3869b6aa-2859-4440-8c3f-d4ae7262f1d1.24f4f90a-7d97-43b7-a01a-0c90a44e3ac2",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.40956.13921136372397111.07c9d331-0ddc-4ce7-bbec-a2dab7a9027f.9fc21580-e05e-4613-9861-ca1eab9c3613",
       "is_free": false,
       "price_value": 21.99,
       "price_formatted": "$21.99",
@@ -105459,5 +105459,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-17T13:14:15Z"
+  "generated_at": "2026-12-17T22:12:17Z"
 }
