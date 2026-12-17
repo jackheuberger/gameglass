@@ -1,5 +1,5 @@
 {
-  "count": 2849,
+  "count": 2855,
   "market": "US",
   "games": [
     {
@@ -1637,6 +1637,43 @@
       "removed_at": null
     },
     {
+      "id": "ACTIVEMATTER",
+      "title": "Active Matter",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9MZ1SK7H6LB6"
+      ],
+      "xcloud_title_id": "ACTIVEMATTER",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Gaijin Distribution Kft",
+      "developer": "Team Matter",
+      "base_product_id": "9MZ1SK7H6LB6",
+      "xbox_title_id": 1619206606,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.27713.13883690866834429.6578eede-fa88-4437-b057-9028ab40d13c.35c93844-daef-4c0b-bc5c-7962c4251a54",
+      "is_free": false,
+      "price_value": 29.99,
+      "price_formatted": "$29.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-17T13:14:15Z",
+      "last_changed_at": "2026-12-17T13:14:15Z",
+      "added_at": "2026-12-17T13:14:15Z",
+      "removed_at": null
+    },
+    {
       "id": "ADINFINITUM",
       "title": "Ad Infinitum",
       "streamable": true,
@@ -1782,6 +1819,43 @@
       "first_seen_at": "2026-07-30T08:55:10Z",
       "last_changed_at": "2026-07-30T08:55:10Z",
       "added_at": "2026-07-30T08:55:10Z",
+      "removed_at": null
+    },
+    {
+      "id": "AEREA",
+      "title": "AereA",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "C5H7KSZFCRXT"
+      ],
+      "xcloud_title_id": "AEREA",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "SOEDESCO Publishing",
+      "developer": "SOEDESCO Publishing",
+      "base_product_id": "C5H7KSZFCRXT",
+      "xbox_title_id": 646333897,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.64777.67213325285816178.5c3d3470-a607-4fe9-92c3-1b3bbae1630c.d7f37ef4-42d3-4c81-a71a-fa2485d357b6",
+      "is_free": false,
+      "price_value": 9.99,
+      "price_formatted": "$9.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-17T13:14:15Z",
+      "last_changed_at": "2026-12-17T13:14:15Z",
+      "added_at": "2026-12-17T13:14:15Z",
       "removed_at": null
     },
     {
@@ -2892,6 +2966,43 @@
       "first_seen_at": "2026-07-10T16:11:29Z",
       "last_changed_at": "2026-07-10T22:11:03Z",
       "added_at": null,
+      "removed_at": null
+    },
+    {
+      "id": "ALIENBREED35THANNIVERSARY",
+      "title": "Alien Breed 35th Anniversary",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9NJP5VNWJZXW"
+      ],
+      "xcloud_title_id": "ALIENBREED35THANNIVERSARY",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Commodore",
+      "developer": "Antstream",
+      "base_product_id": "9NJP5VNWJZXW",
+      "xbox_title_id": 1938903999,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.29717.13676863509639264.aaee7ea4-3d6b-4496-9d17-ed065f351f94.4b3f8cf4-30a1-46a8-857e-75ac79f1b13b",
+      "is_free": false,
+      "price_value": 24.99,
+      "price_formatted": "$24.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-17T13:14:15Z",
+      "last_changed_at": "2026-12-17T13:14:15Z",
+      "added_at": "2026-12-17T13:14:15Z",
       "removed_at": null
     },
     {
@@ -12064,6 +12175,43 @@
       "removed_at": null
     },
     {
+      "id": "BROKENLOREDONTLIE",
+      "title": "BrokenLore: DON'T LIE",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9NN0TCQRQMK6"
+      ],
+      "xcloud_title_id": "BROKENLOREDONTLIE",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Wired Productions",
+      "developer": " Serafini Productions",
+      "base_product_id": "9NN0TCQRQMK6",
+      "xbox_title_id": 2033008967,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.58720.13752150799085431.27a6fba3-4a85-4419-9ab4-65e6dbdc6f93.589480e2-9008-4609-8860-84febb8c6516",
+      "is_free": false,
+      "price_value": 15.99,
+      "price_formatted": "$15.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-17T13:14:15Z",
+      "last_changed_at": "2026-12-17T13:14:15Z",
+      "added_at": "2026-12-17T13:14:15Z",
+      "removed_at": null
+    },
+    {
       "id": "BROKENLOREFOLLOW",
       "title": "BrokenLore: FOLLOW",
       "streamable": true,
@@ -19127,6 +19275,43 @@
       "removed_at": null
     },
     {
+      "id": "CULDCEPTTHEFIRSTSATURNTRIBUTE",
+      "title": "Culdcept The First Saturn Tribute",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9MT2RZF7VL3P"
+      ],
+      "xcloud_title_id": "CULDCEPTTHEFIRSTSATURNTRIBUTE",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Clear River Games AB",
+      "developer": "CITY CONNECTION",
+      "base_product_id": "9MT2RZF7VL3P",
+      "xbox_title_id": 2093569775,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.25681.13821007762894608.a7d1cc8a-e429-4b65-b6ce-e66b5a3682a5.9a51d8d8-c45b-4585-9f98-38e6b5cfb419",
+      "is_free": false,
+      "price_value": 29.99,
+      "price_formatted": "$29.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-17T13:14:15Z",
+      "last_changed_at": "2026-12-17T13:14:15Z",
+      "added_at": "2026-12-17T13:14:15Z",
+      "removed_at": null
+    },
+    {
       "id": "CULTOFTHELAMB",
       "title": "Cult of the Lamb",
       "streamable": true,
@@ -21295,6 +21480,43 @@
       "first_seen_at": "2026-08-15T13:04:09Z",
       "last_changed_at": "2026-08-15T13:04:09Z",
       "added_at": "2026-08-15T13:04:09Z",
+      "removed_at": null
+    },
+    {
+      "id": "DECKOFHAUNTS",
+      "title": "Deck of Haunts",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9NZWQ5CK8XK3"
+      ],
+      "xcloud_title_id": "DECKOFHAUNTS",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "DANGEN Entertainment",
+      "developer": "Mantis Games",
+      "base_product_id": "9NZWQ5CK8XK3",
+      "xbox_title_id": 1951070148,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.33281.14472497528439878.e69b048a-7daa-49a3-983a-8daf70a669bf.bf6811da-9535-485d-89f2-8632c5d0b991",
+      "is_free": false,
+      "price_value": 19.99,
+      "price_formatted": "$19.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-17T13:14:15Z",
+      "last_changed_at": "2026-12-17T13:14:15Z",
+      "added_at": "2026-12-17T13:14:15Z",
       "removed_at": null
     },
     {
@@ -33161,7 +33383,7 @@
       "developer": "Epic Games Inc.",
       "base_product_id": "BT5P2X999VH2",
       "xbox_title_id": 267695549,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.32324.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.11a1fa31-2b09-42b0-9a41-c1b8119a3bc5",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.4012.70702278257994163.d090ab68-ae28-4297-8757-a73a0626a1c2.cdab4a63-2394-4960-928b-857a4133a654",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -33458,7 +33680,7 @@
       "developer": "WOORE",
       "base_product_id": "9N40V65R2R3R",
       "xbox_title_id": null,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.4783.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.a4987b51-7d2c-42c3-85ce-70ab4d5b4666",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.62095.13997035844336362.b022fe76-c2a7-4e0c-b911-dc2780996a00.ac8d967b-e6a8-4266-9772-54191be524e6",
       "is_free": false,
       "price_value": 29.99,
       "price_formatted": "$29.99",
@@ -105237,5 +105459,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-17T05:57:56Z"
+  "generated_at": "2026-12-17T13:14:15Z"
 }
