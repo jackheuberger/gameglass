@@ -2246,9 +2246,9 @@
         "FERDINAND"
       ],
       "tiers": {
-        "essential": "purchase",
+        "essential": "included",
         "premium": "included",
-        "starter": "purchase",
+        "starter": "included",
         "ultimate": "included"
       },
       "publisher": "Xbox Game Studios",
@@ -2261,7 +2261,7 @@
       "price_formatted": "$34.99",
       "price_currency": "USD",
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-07-10T22:11:03Z",
+      "last_changed_at": "2026-12-17T05:57:56Z",
       "added_at": null,
       "removed_at": null
     },
@@ -38554,9 +38554,9 @@
         "FERDINAND"
       ],
       "tiers": {
-        "essential": "purchase",
+        "essential": "included",
         "premium": "included",
-        "starter": "purchase",
+        "starter": "included",
         "ultimate": "included"
       },
       "publisher": "Microsoft Studios",
@@ -38569,7 +38569,7 @@
       "price_formatted": "$39.99",
       "price_currency": "USD",
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-07-10T22:11:03Z",
+      "last_changed_at": "2026-12-17T05:57:56Z",
       "added_at": null,
       "removed_at": null
     },
@@ -105237,5 +105237,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-16T21:10:33Z"
+  "generated_at": "2026-12-17T05:57:56Z"
 }
