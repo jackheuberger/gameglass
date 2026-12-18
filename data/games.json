@@ -1,5 +1,5 @@
 {
-  "count": 2856,
+  "count": 2857,
   "market": "US",
   "games": [
     {
@@ -9659,9 +9659,46 @@
       "removed_at": null
     },
     {
+      "id": "BIOSHOCK",
+      "title": "BioShock (XBOX 360)",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "BTBMZQ3FM2V8"
+      ],
+      "xcloud_title_id": "BIOSHOCK",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "2K Games",
+      "developer": "2K Boston, 2K Austraila",
+      "base_product_id": "BTBMZQ3FM2V8",
+      "xbox_title_id": 682261728,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.1951.70815935186366227.c6576fc3-cfa7-4d6d-a0c3-857f3a4bfe46.f993806d-4159-412b-af38-ce9faa4a6181",
+      "is_free": false,
+      "price_value": 19.99,
+      "price_formatted": "$19.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-18T12:53:24Z",
+      "last_changed_at": "2026-12-18T12:53:24Z",
+      "added_at": "2026-12-18T12:53:24Z",
+      "removed_at": null
+    },
+    {
       "id": "BIOSHOCK2",
       "title": "BioShock 2",
-      "streamable": false,
+      "streamable": true,
       "market": "US",
       "product_ids": [
         "BVXR4C8LTHS1"
@@ -9691,9 +9728,9 @@
       "price_formatted": "$19.99",
       "price_currency": "USD",
       "first_seen_at": "2026-12-11T15:14:18Z",
-      "last_changed_at": "2026-12-15T14:03:18Z",
-      "added_at": "2026-12-11T15:14:18Z",
-      "removed_at": "2026-12-15T14:03:18Z"
+      "last_changed_at": "2026-12-18T12:53:24Z",
+      "added_at": "2026-12-18T12:53:24Z",
+      "removed_at": null
     },
     {
       "id": "BIOSHOCK2LEGACYEDITION",
@@ -9735,7 +9772,7 @@
     {
       "id": "BIOSHOCKINFINITE",
       "title": "BioShock Infinite",
-      "streamable": false,
+      "streamable": true,
       "market": "US",
       "product_ids": [
         "C4XX6JL0N0DM"
@@ -9765,9 +9802,9 @@
       "price_formatted": "$29.99",
       "price_currency": "USD",
       "first_seen_at": "2026-12-11T15:14:18Z",
-      "last_changed_at": "2026-12-15T14:03:18Z",
-      "added_at": "2026-12-11T15:14:18Z",
-      "removed_at": "2026-12-15T14:03:18Z"
+      "last_changed_at": "2026-12-18T12:53:24Z",
+      "added_at": "2026-12-18T12:53:24Z",
+      "removed_at": null
     },
     {
       "id": "BIOSHOCKINFINITELEGACYEDITION",
@@ -68263,7 +68300,7 @@
     {
       "id": "POWERRANGERSBATTLEFORTHEGRID",
       "title": "Power Rangers: Battle for the Grid",
-      "streamable": true,
+      "streamable": false,
       "market": "US",
       "product_ids": [
         "9P5VMG8D4P4B"
@@ -68293,9 +68330,9 @@
       "price_formatted": "$19.99",
       "price_currency": "USD",
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-07-10T22:11:03Z",
+      "last_changed_at": "2026-12-18T12:53:24Z",
       "added_at": null,
-      "removed_at": null
+      "removed_at": "2026-12-18T12:53:24Z"
     },
     {
       "id": "POWERSTARGOLF",
@@ -105496,5 +105533,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-18T05:29:09Z"
+  "generated_at": "2026-12-18T12:53:24Z"
 }

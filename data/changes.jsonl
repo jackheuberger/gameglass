@@ -5435,3 +5435,7 @@
 {"kind":"game_added","new_value":null,"detail":"Active Matter","xcloud_title_id":"ACTIVEMATTER","run_id":459,"old_value":null,"tier_key":null,"game_id":"ACTIVEMATTER","occurred_at":"2026-12-17T13:14:15Z"}
 {"kind":"game_added","new_value":null,"detail":"BrokenLore: DON'T LIE","xcloud_title_id":"BROKENLOREDONTLIE","run_id":459,"old_value":null,"tier_key":null,"game_id":"BROKENLOREDONTLIE","occurred_at":"2026-12-17T13:14:15Z"}
 {"kind":"game_added","new_value":null,"detail":"Animal Shelter 2","xcloud_title_id":"ANIMALSHELTER2","run_id":461,"old_value":null,"tier_key":null,"game_id":"ANIMALSHELTER2","occurred_at":"2026-12-18T05:29:09Z"}
+{"kind":"game_added","new_value":null,"detail":"BioShock 2","xcloud_title_id":"BIOSHOCK2","run_id":462,"old_value":null,"tier_key":null,"game_id":"BIOSHOCK2","occurred_at":"2026-12-18T12:53:24Z"}
+{"kind":"game_added","new_value":null,"detail":"BioShock Infinite","xcloud_title_id":"BIOSHOCKINFINITE","run_id":462,"old_value":null,"tier_key":null,"game_id":"BIOSHOCKINFINITE","occurred_at":"2026-12-18T12:53:24Z"}
+{"kind":"game_added","new_value":null,"detail":"BioShock (XBOX 360)","xcloud_title_id":"BIOSHOCK","run_id":462,"old_value":null,"tier_key":null,"game_id":"BIOSHOCK","occurred_at":"2026-12-18T12:53:24Z"}
+{"kind":"game_removed","new_value":null,"detail":"Power Rangers: Battle for the Grid","xcloud_title_id":"POWERRANGERSBATTLEFORTHEGRID","run_id":462,"old_value":null,"tier_key":null,"game_id":"POWERRANGERSBATTLEFORTHEGRID","occurred_at":"2026-12-18T12:53:24Z"}
