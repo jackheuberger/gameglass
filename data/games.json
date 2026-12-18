@@ -1,5 +1,5 @@
 {
-  "count": 2855,
+  "count": 2856,
   "market": "US",
   "games": [
     {
@@ -4002,6 +4002,43 @@
       "first_seen_at": "2026-07-10T16:11:29Z",
       "last_changed_at": "2026-07-10T22:11:03Z",
       "added_at": null,
+      "removed_at": null
+    },
+    {
+      "id": "ANIMALSHELTER2",
+      "title": "Animal Shelter 2",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9PLBQVR9XBQ4"
+      ],
+      "xcloud_title_id": "ANIMALSHELTER2",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Games Incubator S.A",
+      "developer": "Games Incubator S.A., ConsoleWay S.A.",
+      "base_product_id": "9PLBQVR9XBQ4",
+      "xbox_title_id": 2126588779,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.64263.14316366865697143.abc8d4f5-ba63-4eb0-bb74-3a0f5af7538d.9fbc7005-8036-4ee9-955c-a1954350662d",
+      "is_free": false,
+      "price_value": 24.99,
+      "price_formatted": "$24.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-18T05:29:09Z",
+      "last_changed_at": "2026-12-18T05:29:09Z",
+      "added_at": "2026-12-18T05:29:09Z",
       "removed_at": null
     },
     {
@@ -105459,5 +105496,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-17T22:12:17Z"
+  "generated_at": "2026-12-18T05:29:09Z"
 }
