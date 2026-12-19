@@ -5439,3 +5439,6 @@
 {"kind":"game_added","new_value":null,"detail":"BioShock Infinite","xcloud_title_id":"BIOSHOCKINFINITE","run_id":462,"old_value":null,"tier_key":null,"game_id":"BIOSHOCKINFINITE","occurred_at":"2026-12-18T12:53:24Z"}
 {"kind":"game_added","new_value":null,"detail":"BioShock (XBOX 360)","xcloud_title_id":"BIOSHOCK","run_id":462,"old_value":null,"tier_key":null,"game_id":"BIOSHOCK","occurred_at":"2026-12-18T12:53:24Z"}
 {"kind":"game_removed","new_value":null,"detail":"Power Rangers: Battle for the Grid","xcloud_title_id":"POWERRANGERSBATTLEFORTHEGRID","run_id":462,"old_value":null,"tier_key":null,"game_id":"POWERRANGERSBATTLEFORTHEGRID","occurred_at":"2026-12-18T12:53:24Z"}
+{"kind":"price_changed","new_value":null,"detail":"BioShock 2","xcloud_title_id":"BIOSHOCK2","run_id":464,"old_value":"$19.99","tier_key":null,"game_id":"BIOSHOCK2","occurred_at":"2026-12-19T05:19:55Z"}
+{"kind":"price_changed","new_value":null,"detail":"BioShock Infinite","xcloud_title_id":"BIOSHOCKINFINITE","run_id":464,"old_value":"$29.99","tier_key":null,"game_id":"BIOSHOCKINFINITE","occurred_at":"2026-12-19T05:19:55Z"}
+{"kind":"price_changed","new_value":null,"detail":"BioShock (XBOX 360)","xcloud_title_id":"BIOSHOCK","run_id":464,"old_value":"$19.99","tier_key":null,"game_id":"BIOSHOCK","occurred_at":"2026-12-19T05:19:55Z"}

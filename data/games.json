@@ -9687,11 +9687,11 @@
       "xbox_title_id": 682261728,
       "image_url": "https://store-images.s-microsoft.com/image/apps.1951.70815935186366227.c6576fc3-cfa7-4d6d-a0c3-857f3a4bfe46.f993806d-4159-412b-af38-ce9faa4a6181",
       "is_free": false,
-      "price_value": 19.99,
-      "price_formatted": "$19.99",
-      "price_currency": "USD",
+      "price_value": null,
+      "price_formatted": null,
+      "price_currency": null,
       "first_seen_at": "2026-12-18T12:53:24Z",
-      "last_changed_at": "2026-12-18T12:53:24Z",
+      "last_changed_at": "2026-12-19T05:19:55Z",
       "added_at": "2026-12-18T12:53:24Z",
       "removed_at": null
     },
@@ -9724,11 +9724,11 @@
       "xbox_title_id": 799028110,
       "image_url": "https://store-images.s-microsoft.com/image/apps.31169.71201484295719234.3fd6bf33-c877-457c-bb99-cd0909ae2c4c.344b265a-8383-43c9-af72-1e7f3f6401ab",
       "is_free": false,
-      "price_value": 19.99,
-      "price_formatted": "$19.99",
-      "price_currency": "USD",
+      "price_value": null,
+      "price_formatted": null,
+      "price_currency": null,
       "first_seen_at": "2026-12-11T15:14:18Z",
-      "last_changed_at": "2026-12-18T12:53:24Z",
+      "last_changed_at": "2026-12-19T05:19:55Z",
       "added_at": "2026-12-18T12:53:24Z",
       "removed_at": null
     },
@@ -9798,11 +9798,11 @@
       "xbox_title_id": 149827734,
       "image_url": "https://store-images.s-microsoft.com/image/apps.26215.67464002826651900.5ac05a93-3cb3-46b8-ae2a-db17dc2eb01e.ecc398cc-6a7b-4e5f-8284-78796581e338",
       "is_free": false,
-      "price_value": 29.99,
-      "price_formatted": "$29.99",
-      "price_currency": "USD",
+      "price_value": null,
+      "price_formatted": null,
+      "price_currency": null,
       "first_seen_at": "2026-12-11T15:14:18Z",
-      "last_changed_at": "2026-12-18T12:53:24Z",
+      "last_changed_at": "2026-12-19T05:19:55Z",
       "added_at": "2026-12-18T12:53:24Z",
       "removed_at": null
     },
@@ -66775,7 +66775,7 @@
       "developer": "Vulcron",
       "base_product_id": "9P4909RMFJRC",
       "xbox_title_id": 1631329360,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.40192.14592733816524994.cb5b62ae-e7e9-406d-930d-b8d1ae09b6fe.1a8f4454-69f1-4153-a4cc-fc641c8864b7",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.7924.14592733816524994.073b9e76-d581-4b98-8560-cb3b5f003bf6.e40b9436-ff33-4335-b3e1-938ee1dc4976",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -105533,5 +105533,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-18T22:06:27Z"
+  "generated_at": "2026-12-19T05:19:55Z"
 }
