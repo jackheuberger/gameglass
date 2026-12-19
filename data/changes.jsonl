@@ -5445,3 +5445,6 @@
 {"kind":"game_removed","new_value":null,"detail":"BioShock (XBOX 360)","xcloud_title_id":"BIOSHOCK","run_id":465,"old_value":null,"tier_key":null,"game_id":"BIOSHOCK","occurred_at":"2026-12-19T12:17:00Z"}
 {"kind":"game_removed","new_value":null,"detail":"BioShock 2","xcloud_title_id":"BIOSHOCK2","run_id":465,"old_value":null,"tier_key":null,"game_id":"BIOSHOCK2","occurred_at":"2026-12-19T12:17:00Z"}
 {"kind":"game_removed","new_value":null,"detail":"BioShock Infinite","xcloud_title_id":"BIOSHOCKINFINITE","run_id":465,"old_value":null,"tier_key":null,"game_id":"BIOSHOCKINFINITE","occurred_at":"2026-12-19T12:17:00Z"}
+{"kind":"game_added","new_value":null,"detail":"BioShock 2","xcloud_title_id":"BIOSHOCK2","run_id":466,"old_value":null,"tier_key":null,"game_id":"BIOSHOCK2","occurred_at":"2026-12-19T17:14:28Z"}
+{"kind":"game_added","new_value":null,"detail":"BioShock Infinite","xcloud_title_id":"BIOSHOCKINFINITE","run_id":466,"old_value":null,"tier_key":null,"game_id":"BIOSHOCKINFINITE","occurred_at":"2026-12-19T17:14:28Z"}
+{"kind":"game_added","new_value":null,"detail":"BioShock (XBOX 360)","xcloud_title_id":"BIOSHOCK","run_id":466,"old_value":null,"tier_key":null,"game_id":"BIOSHOCK","occurred_at":"2026-12-19T17:14:28Z"}
