@@ -9661,7 +9661,7 @@
     {
       "id": "BIOSHOCK",
       "title": "BioShock (XBOX 360)",
-      "streamable": true,
+      "streamable": false,
       "market": "US",
       "product_ids": [
         "BTBMZQ3FM2V8"
@@ -9691,14 +9691,14 @@
       "price_formatted": null,
       "price_currency": null,
       "first_seen_at": "2026-12-18T12:53:24Z",
-      "last_changed_at": "2026-12-19T17:14:28Z",
+      "last_changed_at": "2026-12-19T21:25:39Z",
       "added_at": "2026-12-19T17:14:28Z",
-      "removed_at": null
+      "removed_at": "2026-12-19T21:25:39Z"
     },
     {
       "id": "BIOSHOCK2",
       "title": "BioShock 2",
-      "streamable": true,
+      "streamable": false,
       "market": "US",
       "product_ids": [
         "BVXR4C8LTHS1"
@@ -9728,9 +9728,9 @@
       "price_formatted": null,
       "price_currency": null,
       "first_seen_at": "2026-12-11T15:14:18Z",
-      "last_changed_at": "2026-12-19T17:14:28Z",
+      "last_changed_at": "2026-12-19T21:25:39Z",
       "added_at": "2026-12-19T17:14:28Z",
-      "removed_at": null
+      "removed_at": "2026-12-19T21:25:39Z"
     },
     {
       "id": "BIOSHOCK2LEGACYEDITION",
@@ -9772,7 +9772,7 @@
     {
       "id": "BIOSHOCKINFINITE",
       "title": "BioShock Infinite",
-      "streamable": true,
+      "streamable": false,
       "market": "US",
       "product_ids": [
         "C4XX6JL0N0DM"
@@ -9802,9 +9802,9 @@
       "price_formatted": null,
       "price_currency": null,
       "first_seen_at": "2026-12-11T15:14:18Z",
-      "last_changed_at": "2026-12-19T17:14:28Z",
+      "last_changed_at": "2026-12-19T21:25:39Z",
       "added_at": "2026-12-19T17:14:28Z",
-      "removed_at": null
+      "removed_at": "2026-12-19T21:25:39Z"
     },
     {
       "id": "BIOSHOCKINFINITELEGACYEDITION",
@@ -105533,5 +105533,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-19T17:14:28Z"
+  "generated_at": "2026-12-19T21:25:39Z"
 }
