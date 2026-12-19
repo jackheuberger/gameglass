@@ -5442,3 +5442,6 @@
 {"kind":"price_changed","new_value":null,"detail":"BioShock 2","xcloud_title_id":"BIOSHOCK2","run_id":464,"old_value":"$19.99","tier_key":null,"game_id":"BIOSHOCK2","occurred_at":"2026-12-19T05:19:55Z"}
 {"kind":"price_changed","new_value":null,"detail":"BioShock Infinite","xcloud_title_id":"BIOSHOCKINFINITE","run_id":464,"old_value":"$29.99","tier_key":null,"game_id":"BIOSHOCKINFINITE","occurred_at":"2026-12-19T05:19:55Z"}
 {"kind":"price_changed","new_value":null,"detail":"BioShock (XBOX 360)","xcloud_title_id":"BIOSHOCK","run_id":464,"old_value":"$19.99","tier_key":null,"game_id":"BIOSHOCK","occurred_at":"2026-12-19T05:19:55Z"}
+{"kind":"game_removed","new_value":null,"detail":"BioShock (XBOX 360)","xcloud_title_id":"BIOSHOCK","run_id":465,"old_value":null,"tier_key":null,"game_id":"BIOSHOCK","occurred_at":"2026-12-19T12:17:00Z"}
+{"kind":"game_removed","new_value":null,"detail":"BioShock 2","xcloud_title_id":"BIOSHOCK2","run_id":465,"old_value":null,"tier_key":null,"game_id":"BIOSHOCK2","occurred_at":"2026-12-19T12:17:00Z"}
+{"kind":"game_removed","new_value":null,"detail":"BioShock Infinite","xcloud_title_id":"BIOSHOCKINFINITE","run_id":465,"old_value":null,"tier_key":null,"game_id":"BIOSHOCKINFINITE","occurred_at":"2026-12-19T12:17:00Z"}
