@@ -1,5 +1,5 @@
 {
-  "count": 2857,
+  "count": 2859,
   "market": "US",
   "games": [
     {
@@ -6586,7 +6586,7 @@
       "developer": "System Era Softworks",
       "base_product_id": "9NBLGGH43KZB",
       "xbox_title_id": 568182861,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.64849.13510798887933723.57e43f19-4066-429e-b1a2-caea56e427b4.860c35a4-ccbf-413e-9574-1c7c8826d6c6",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.53459.13510798887933723.df9403cc-2025-46e1-bd0e-b7ffb3472b71.f090b459-c0a9-41a1-917c-e45a87421cf4",
       "is_free": false,
       "price_value": 29.99,
       "price_formatted": "$29.99",
@@ -70998,6 +70998,80 @@
       "removed_at": null
     },
     {
+      "id": "RAYMANLEGENDSRETOLD",
+      "title": "Rayman Legends Retold",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9N8GKV7S03KJ"
+      ],
+      "xcloud_title_id": "RAYMANLEGENDSRETOLD",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Ubisoft",
+      "developer": "",
+      "base_product_id": "9N8GKV7S03KJ",
+      "xbox_title_id": 1677630070,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.53860.14050004692691549.a522b7d9-b71f-4540-b199-04398af1e3bb.999aceb1-5e7c-41c2-9c61-b4d7f19417aa",
+      "is_free": false,
+      "price_value": null,
+      "price_formatted": null,
+      "price_currency": null,
+      "first_seen_at": "2026-12-22T00:43:12Z",
+      "last_changed_at": "2026-12-22T00:43:12Z",
+      "added_at": "2026-12-22T00:43:12Z",
+      "removed_at": null
+    },
+    {
+      "id": "RAYMANORIGINSENHANCEDEDITION",
+      "title": "Rayman Origins: Enhanced Edition",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9PHH9TN3PSCG"
+      ],
+      "xcloud_title_id": "RAYMANORIGINSENHANCEDEDITION",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "Ubisoft",
+      "developer": "",
+      "base_product_id": "9PHH9TN3PSCG",
+      "xbox_title_id": 1700983074,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.59495.14235737447858279.df56875e-0fb3-4b0a-9c89-69a8ca9cdbad.6545a0fa-3c6b-4d5d-bfa0-af9a24308ed3",
+      "is_free": false,
+      "price_value": null,
+      "price_formatted": null,
+      "price_currency": null,
+      "first_seen_at": "2026-12-22T00:43:12Z",
+      "last_changed_at": "2026-12-22T00:43:12Z",
+      "added_at": "2026-12-22T00:43:12Z",
+      "removed_at": null
+    },
+    {
       "id": "READYORNOT",
       "title": "Ready or Not",
       "streamable": true,
@@ -104486,7 +104560,7 @@
       "developer": "KURO GAMES",
       "base_product_id": "9P41GS5W1C6L",
       "xbox_title_id": 2025121273,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.23932.14597666972638877.997ecdaf-86da-490b-9c6a-bb00a16ac10c.d7b6b4ad-ba8b-4a53-b904-5296b4c79b20",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.27124.14597666972638877.4c000169-8e88-4797-9f1a-a7bf86e2658a.48f173db-adc3-42b7-b063-ca8235e1f94d",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -105533,5 +105607,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-21T15:32:37Z"
+  "generated_at": "2026-12-22T00:43:12Z"
 }

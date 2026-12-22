@@ -5451,3 +5451,5 @@
 {"kind":"game_removed","new_value":null,"detail":"BioShock (XBOX 360)","xcloud_title_id":"BIOSHOCK","run_id":467,"old_value":null,"tier_key":null,"game_id":"BIOSHOCK","occurred_at":"2026-12-19T21:25:39Z"}
 {"kind":"game_removed","new_value":null,"detail":"BioShock 2","xcloud_title_id":"BIOSHOCK2","run_id":467,"old_value":null,"tier_key":null,"game_id":"BIOSHOCK2","occurred_at":"2026-12-19T21:25:39Z"}
 {"kind":"game_removed","new_value":null,"detail":"BioShock Infinite","xcloud_title_id":"BIOSHOCKINFINITE","run_id":467,"old_value":null,"tier_key":null,"game_id":"BIOSHOCKINFINITE","occurred_at":"2026-12-19T21:25:39Z"}
+{"kind":"game_added","new_value":null,"detail":"Rayman Legends Retold","xcloud_title_id":"RAYMANLEGENDSRETOLD","run_id":473,"old_value":null,"tier_key":null,"game_id":"RAYMANLEGENDSRETOLD","occurred_at":"2026-12-22T00:43:12Z"}
+{"kind":"game_added","new_value":null,"detail":"Rayman Origins: Enhanced Edition","xcloud_title_id":"RAYMANORIGINSENHANCEDEDITION","run_id":473,"old_value":null,"tier_key":null,"game_id":"RAYMANORIGINSENHANCEDEDITION","occurred_at":"2026-12-22T00:43:12Z"}
