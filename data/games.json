@@ -64560,7 +64560,7 @@
       "developer": "Recreate Games",
       "base_product_id": "9MZ08RDQ4DM1",
       "xbox_title_id": 2093153073,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.22908.13884485183103116.59d2d2b9-8ac6-4523-9071-c8b11aa3756a.63bf90a3-252d-44f6-b73e-c61405c8499e",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.20068.13884485183103116.16975ced-6085-4114-acc3-a227894bf422.6b22605e-a4b6-4c95-b746-d28c3ba6cfd5",
       "is_free": false,
       "price_value": 19.99,
       "price_formatted": "$19.99",
@@ -105607,5 +105607,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-22T23:14:47Z"
+  "generated_at": "2026-12-23T06:07:10Z"
 }
