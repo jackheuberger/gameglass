@@ -62610,7 +62610,7 @@
     },
     {
       "id": "OFFTHEGRIDGAMEPREVIEW",
-      "title": "Off The Grid (Game Preview)",
+      "title": "Off The Grid",
       "streamable": true,
       "market": "US",
       "product_ids": [
@@ -104079,7 +104079,7 @@
       "developer": "Wargaming.net",
       "base_product_id": "9N11JM7F5CXK",
       "xbox_title_id": 1649064189,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.13709.13914660851585642.c86b5e1a-1876-4f90-9d8d-670a48ce5840.2b89b207-3483-4b48-be81-452734ad70a7",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.51455.13914660851585642.32ecf9ed-3f8e-4d26-87ac-eace400c5468.88d93ab9-5971-4eb5-beb6-0237faf83395",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -105607,5 +105607,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-23T06:07:10Z"
+  "generated_at": "2026-12-23T13:56:44Z"
 }
