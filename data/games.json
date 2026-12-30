@@ -59624,7 +59624,7 @@
       "developer": "",
       "base_product_id": "9P8SQQJ5T94B",
       "xbox_title_id": 1837410971,
-      "image_url": "https://store-images.s-microsoft.com/image/apps.41994.14085855469646025.79385fad-0738-4130-a98b-b6f34ec818c6.cd5acc18-bb04-42c9-b97a-01e41d77ee49",
+      "image_url": "https://store-images.s-microsoft.com/image/apps.151.14085855469646025.688e58aa-3aa4-4dcb-857a-a3880d76379d.869f9067-b75e-4166-ae3a-6e3cadeed841",
       "is_free": false,
       "price_value": 0.0,
       "price_formatted": "$0.00",
@@ -105607,5 +105607,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-29T20:04:36Z"
+  "generated_at": "2026-12-30T06:36:15Z"
 }
