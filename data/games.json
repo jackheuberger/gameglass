@@ -1,5 +1,5 @@
 {
-  "count": 2859,
+  "count": 2860,
   "market": "US",
   "games": [
     {
@@ -6970,7 +6970,7 @@
     {
       "id": "AVATARTHELASTAIRBENDERQUESTFORBALANCE",
       "title": "Avatar The Last Airbender: Quest for Balance",
-      "streamable": true,
+      "streamable": false,
       "market": "US",
       "product_ids": [
         "9N2QS4Z635WT"
@@ -7000,9 +7000,9 @@
       "price_formatted": null,
       "price_currency": null,
       "first_seen_at": "2026-08-15T13:04:09Z",
-      "last_changed_at": "2026-12-31T06:28:36Z",
+      "last_changed_at": "2026-12-31T19:57:37Z",
       "added_at": "2026-08-15T13:04:09Z",
-      "removed_at": null
+      "removed_at": "2026-12-31T19:57:37Z"
     },
     {
       "id": "AVICIIINVECTOR",
@@ -7155,7 +7155,7 @@
     {
       "id": "BABYSHARKSINGSWIMPARTY",
       "title": "Baby Shark™: Sing & Swim Party",
-      "streamable": true,
+      "streamable": false,
       "market": "US",
       "product_ids": [
         "9PJFS5DCZW4T"
@@ -7185,9 +7185,9 @@
       "price_formatted": null,
       "price_currency": null,
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-12-31T06:28:36Z",
+      "last_changed_at": "2026-12-31T19:57:37Z",
       "added_at": null,
-      "removed_at": null
+      "removed_at": "2026-12-31T19:57:37Z"
     },
     {
       "id": "BACK4BLOOD",
@@ -11321,6 +11321,43 @@
       "first_seen_at": "2026-07-10T16:11:29Z",
       "last_changed_at": "2026-07-10T22:11:03Z",
       "added_at": null,
+      "removed_at": null
+    },
+    {
+      "id": "BOMBANANA",
+      "title": "BOMBANANA!",
+      "streamable": true,
+      "market": "US",
+      "product_ids": [
+        "9P80X661L0QT"
+      ],
+      "xcloud_title_id": "BOMBANANA",
+      "programs": [
+        "GPULTIMATE",
+        "CALLISTO",
+        "DIA",
+        "EUROPA",
+        "TRITON",
+        "FERDINAND"
+      ],
+      "tiers": {
+        "essential": "purchase",
+        "premium": "purchase",
+        "starter": "purchase",
+        "ultimate": "purchase"
+      },
+      "publisher": "TARK",
+      "developer": "Lefto Studio, NAISU",
+      "base_product_id": "9P80X661L0QT",
+      "xbox_title_id": 1664599867,
+      "image_url": "https://store-images.s-microsoft.com/image/apps.19775.14097153195873930.b88e1b33-6074-494f-a029-230a76c1d2c9.cbeebcaf-ca1a-4209-9c98-9169937435d5",
+      "is_free": false,
+      "price_value": 7.99,
+      "price_formatted": "$7.99",
+      "price_currency": "USD",
+      "first_seen_at": "2026-12-31T19:57:37Z",
+      "last_changed_at": "2026-12-31T19:57:37Z",
+      "added_at": "2026-12-31T19:57:37Z",
       "removed_at": null
     },
     {
@@ -42128,7 +42165,7 @@
     {
       "id": "HOTELTRANSYLVANIA3MONSTERSOVERBOARD",
       "title": "Hotel Transylvania 3: Monsters Overboard",
-      "streamable": true,
+      "streamable": false,
       "market": "US",
       "product_ids": [
         "C04B8DGRNP9Q"
@@ -42158,9 +42195,9 @@
       "price_formatted": null,
       "price_currency": null,
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-12-31T06:28:36Z",
+      "last_changed_at": "2026-12-31T19:57:37Z",
       "added_at": null,
-      "removed_at": null
+      "removed_at": "2026-12-31T19:57:37Z"
     },
     {
       "id": "HOTELTRANSYLVANIASCARYTALEADVENTURES",
@@ -56865,7 +56902,7 @@
     {
       "id": "MONSTERJAMSTEELTITANS",
       "title": "Monster Jam Steel Titans",
-      "streamable": true,
+      "streamable": false,
       "market": "US",
       "product_ids": [
         "C2MDS4V6NKNX"
@@ -56895,14 +56932,14 @@
       "price_formatted": null,
       "price_currency": null,
       "first_seen_at": "2026-07-20T02:57:00Z",
-      "last_changed_at": "2026-12-31T06:28:36Z",
+      "last_changed_at": "2026-12-31T19:57:37Z",
       "added_at": "2026-07-20T02:57:00Z",
-      "removed_at": null
+      "removed_at": "2026-12-31T19:57:37Z"
     },
     {
       "id": "MONSTERJAMSTEELTITANS2",
       "title": "Monster Jam Steel Titans 2",
-      "streamable": true,
+      "streamable": false,
       "market": "US",
       "product_ids": [
         "9PJSD2FFQV56"
@@ -56932,9 +56969,9 @@
       "price_formatted": null,
       "price_currency": null,
       "first_seen_at": "2026-08-15T13:04:09Z",
-      "last_changed_at": "2026-12-31T06:28:36Z",
+      "last_changed_at": "2026-12-31T19:57:37Z",
       "added_at": "2026-08-15T13:04:09Z",
-      "removed_at": null
+      "removed_at": "2026-12-31T19:57:37Z"
     },
     {
       "id": "MONSTERNURSERY",
@@ -84199,7 +84236,7 @@
     {
       "id": "STREETOUTLAWS2WINNERTAKESALL",
       "title": "Street Outlaws 2: Winner Takes All",
-      "streamable": true,
+      "streamable": false,
       "market": "US",
       "product_ids": [
         "9NBPZ48WH7F3"
@@ -84229,9 +84266,9 @@
       "price_formatted": null,
       "price_currency": null,
       "first_seen_at": "2026-08-31T05:44:20Z",
-      "last_changed_at": "2026-12-31T06:28:36Z",
+      "last_changed_at": "2026-12-31T19:57:37Z",
       "added_at": "2026-08-31T05:44:20Z",
-      "removed_at": null
+      "removed_at": "2026-12-31T19:57:37Z"
     },
     {
       "id": "STREETRACERCOLLECTIONQUBYTECLASSICS",
@@ -97844,7 +97881,7 @@
     {
       "id": "TROLLHUNTERSDEFENDERSOFARCADIA",
       "title": "Trollhunters: Defenders of Arcadia",
-      "streamable": true,
+      "streamable": false,
       "market": "US",
       "product_ids": [
         "9NV8MJZ96J4K"
@@ -97874,9 +97911,9 @@
       "price_formatted": null,
       "price_currency": null,
       "first_seen_at": "2026-07-10T16:11:29Z",
-      "last_changed_at": "2026-12-31T06:28:36Z",
+      "last_changed_at": "2026-12-31T19:57:37Z",
       "added_at": null,
-      "removed_at": null
+      "removed_at": "2026-12-31T19:57:37Z"
     },
     {
       "id": "TRONCATALYST",
@@ -105607,5 +105644,5 @@
       "removed_at": null
     }
   ],
-  "generated_at": "2026-12-31T06:28:36Z"
+  "generated_at": "2026-12-31T19:57:37Z"
 }
